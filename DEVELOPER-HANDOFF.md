@@ -1,44 +1,40 @@
-# Gaps needing technical assistance
+# Branding implementation handoff — V1 and V2
 
-This developer handoff brings the source brand kits, produced assets, browseable image previews and website research together for collaborative review. Research was checked **13 November 2026**; this is an evidence date, not an implementation deadline. The items below describe observations and work that would benefit from technical assistance, with no attribution of blame.
+**Scope reviewed:** November 28, 2026. This handoff covers the delivered branding assets and their implementation, not a product-readiness audit or a website redevelopment backlog.
 
-Read the [research report](reports/RESEARCH-REPORT.md) and the repository image galleries before changing production sites. Original brand artwork is in `source-brand-kits/`; produced layouts are in `brand-system/` and `social-banners/`; downloadable packs are in `downloads/`.
+## Choose the collection
 
-## P0 — agree the facts used in public copy
-
-| Work item | Acceptance criteria | Evidence |
+| Collection | Purpose | Resources |
 | --- | --- | --- |
-| Record current ecosystem roles and naming | A short approved description exists for Foundation, Vitruveo, Pretrend, Scope and AI Wars; it distinguishes organization, network, asset, application and program. Confirm the Scope/VTRU Scope editorial convention while preserving the supplied logo. Include VTRU, VIBE, HOST, VNS, bridges, Explorer and network metrics in the relationship map where relevant. | [Foundation](https://www.verticalfoundation.net/), [ecosystem](https://www.vitruveo.ai/ecosystem), [Scope About](https://scope.vitruveo.ai/info/about) |
-| Reconcile Pretrend current-version/status copy | The product owner confirms the current version, market currency and availability statement. Market rulebooks, protocol, whitepaper and onboarding describe the same current model, with legacy material clearly dated. | [Pretrend report](reports/brand-research/pretrend-research.md), [whitepaper](https://www.pretrend.ai/whitepaper/), [market rulebook](https://www.pretrend.ai/markets/pumpfun-5/) |
-| Reconcile AI Wars status | Roadmap, Mint and Genesis agree on what is open, delivered and planned. Copy separately identifies the main game, Trends interface and simulated feed. No campaign implies that simulated telemetry is a live main-game feed. | [AI Wars report](reports/brand-research/aiwars-research.md), [roadmap](https://www.epicaiwars.com/roadmap), [Mint](https://www.epicaiwars.com/mint), [Trends](https://www.epicaiwars.com/trends) |
-| Preserve original marks in any deployment | Logos use the supplied SVG/PNG variants at their correct proportions; source hashes remain traceable. No protected geometry or lettering is recreated from a preview image. Existing public kit hashes match all five supplied ZIPs and all 70 members. | [Public-source comparison](reports/evidence/public-brandkit-comparison.json), [brand library](https://www.vitruveo.ai/ecosystem/brands) |
+| Original source kits | Supplied artwork for Vitruveo, Vertical Foundation, Pretrend, AI Wars and VTRU Scope | [Source artwork](source-brand-kits/) |
+| V1 | Preserved design proposals, including neon artwork, decorative elements and proposed copy; not official legacy artwork or approved marketing | [Gallery](GALLERY.md) · [Downloads](downloads/README.md) · [Frozen snapshot](https://github.com/UNI-ASYNC/VTRU-brand/tree/v1.0.0) |
+| V2 | Current general-template collection with supplied marks, sourced wording or editable fields, and open areas for owner-supplied imagery | [Overview](v2/README.md) · [Gallery](v2/GALLERY.md) · [Usage guide](v2/USAGE-GUIDE.md) · [Downloads](downloads/v2/README.md) |
 
-## P1 — improve existing site delivery
+See [versions and provenance](VERSIONS.md) for the distinction. V1 and V2 refer to branding collection revisions, not blockchain protocol versions.
 
-| Work item | Acceptance criteria | Evidence |
-| --- | --- | --- |
-| Pretrend share previews | Relevant published pages declare an approved, reachable image plus appropriate title/description for shared links. Check the resulting Facebook/X preview and cache behavior. Preserve any page-specific metadata. | [Pretrend](https://www.pretrend.ai/), [web asset audit](reports/evidence/web-asset-audit.json) |
-| Scope share previews | Appropriate Facebook/X metadata is available to a link crawler from the published response. Verify title, description, absolute image URL and the resulting preview. Preserve existing client-rendered titles. | [Scope](https://scope.vitruveo.ai/), [Scope report](reports/brand-research/scope-research.md) |
-| Foundation destination links | The owner confirms the preferred Foundation destination; ecosystem links use it consistently. Test both old HTTP/HTTPS addresses and their redirect behavior before retiring old links. VIBE CTA resolves to the intended current app route. | [Foundation report](reports/brand-research/foundation-research.md), [VIBE](https://scope.vitruveo.ai/assets/vibe) |
-| Scope help discovery | The existing About/release-history page is reachable from current navigation. General FAQ navigation leads to useful current answers or another confirmed support destination. | [About](https://scope.vitruveo.ai/info/about), [FAQ route](https://scope.vitruveo.ai/faqers/general) |
-| Confirm icon choices and coverage | Retain the existing favicons. Confirm whether Scope intentionally shares Vitruveo's icon. Check readability in light/dark browser tabs and retain the Foundation's existing declared Apple icon. Create only additional sizes/surfaces actually needed. | [Web asset audit](reports/evidence/web-asset-audit.json) |
+## Delivered and documented
 
-## P2 — confirm the collateral inventory, then fill gaps
+- Five original source ZIPs and 70 unpacked members; the November 13 public-source comparison recorded matching archive and member hashes. [Evidence](reports/evidence/public-brandkit-comparison.json).
+- V1 artwork, editable masters, galleries, packages and audits are preserved.
+- V2 social, website-header, announcement and stationery templates, editable masters, galleries, packages and verification records are available.
+- V2 selected website wording was recorded on November 14, 2026, with source URLs and verification methods. [Copy inventory](v2/reports/COPY-SOURCES.md). This establishes provenance, not current owner approval or product availability.
 
-| Work item | Acceptance criteria |
-| --- | --- |
-| Public resource index | Existing brand kits, developer docs, whitepapers, product onboarding, contact/support and approved media have clear links. Resource owners identify obsolete destinations before replacements are authored. |
-| Press/partner copy and deck | Locate any existing version first. If none is suitable, build current approved short descriptions, contact details and partner material using the P0 fact sheet and source artwork. |
-| Email/newsletter templates | Confirm existing templates, sending systems and responsible owners. Create only missing templates, using verified contact fields and approved copy. |
-| Internal UI/design library | Inventory current product components, typography and tokens. Extend existing components where possible and check accessibility in the actual product context. |
-| Support and incident information | Locate existing help, escalation and incident/status resources before proposing a new platform. Existing network metrics should not be mistaken for incident history. |
+## Implementation checklist
 
-## Review and verification
+- [ ] Select the appropriate brand, collection, platform and canvas from the galleries. Use V2 for general working templates; use V1 proposals only after design approval.
+- [ ] Confirm artwork and copy with the responsible brand owner before publication. Recheck dated source wording or omit it. Replace functional placeholders with approved content; do not invent product claims or slogans.
+- [ ] Preserve original logo geometry, lettering, proportions and colors. Add approved imagery in the V2 artwork area; neutral typography and white canvases are working choices, not a new official palette.
+- [ ] Edit SVG masters for image layouts and DOCX masters for stationery. Export at the intended dimensions and check actual platform crop, legibility and contrast. Keep V1 neon shared background files with their relative SVG references.
+- [ ] Check stationery page flow in the intended word processor; A4 RGB PDFs have no bleed and are not certified commercial-print masters. Retain applicable font license notices.
+- [ ] Where website or social integration is requested, verify the selected images, links, favicon choices, share-preview metadata and resulting previews in the actual destination. Do not replace functioning assets merely because alternatives exist.
+- [ ] Record approval, deployed asset version, destination and verification date when publishing. Template delivery is not evidence of deployment.
 
-- Check visual exports at their intended size and in each platform's actual upload preview; current platform UI crops can vary.
-- Keep the `social-banners/00-Guide-and-Audit/Backgrounds/` files beside their relative SVG references when moving editable neon masters.
-- SVGs and DOCX files are editable masters. PNG/PDF files are presentation exports. Stationery PDFs are A4 RGB without bleed; DOCX structure was checked, but Word/LibreOffice rendering was not performed in the production environment.
-- Separate owner confirmation of copy/status from technical checks that files render and links return the intended resource.
-- Record the deployment date and link-check results when changes are actually shipped. This repository's research date does not mean the sites have already been changed.
+## Optional integration work
 
-The repository is a public review package. Publication does not establish copyright ownership, grant a new license to brand marks, or certify product/financial claims. Original marks remain attributable to their respective owners. Included font license notices must travel with the template fonts.
+Website share cards, favicon coverage and destination links may benefit from branding-specific checks when a deployment is planned. The November 13 observations require fresh verification before being treated as open defects. Press kits, email templates and additional UI design work should be separately scoped only when requested.
+
+## Historical research — separate from implementation
+
+The [research report](reports/RESEARCH-REPORT.md), [evidence register](reports/evidence/reuse-update-create-register.md) and [original V1 handoff](https://github.com/UNI-ASYNC/VTRU-brand/blob/v1.0.0/DEVELOPER-HANDOFF.md) remain available as dated research. Product status, Pretrend market rules, AI Wars roadmap and telemetry, help/FAQ navigation, incident management and broader operational questions are outside this branding delivery. Their inclusion in historical research does not imply they remain unresolved or block use of these assets.
+
+Original marks remain attributable to their owners. Publication does not grant new rights, certify product or financial claims, or establish formal brand-owner approval.
