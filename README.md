@@ -2,13 +2,35 @@
 
 **Pick a picture to find the files you need.** Add your own artwork, download an image or browse community designs.
 
+## Always use official branding
+
+This library is here to help everyone promote Vitruveo and its ecosystem with a consistent, recognizable identity. **Always start with the official brand marks** provided in the [original brand kits](source-brand-kits/) for Vitruveo, Vertical Foundation, Pretrend, AI Wars and VTRU Scope. Keep the supplied logo, lettering, colors and proportions intact. Add your own approved imagery and message around the brand — never redraw, stretch, recolor or replace the official mark with AI-generated artwork.
+
+The templates, emojis and stickers are community-created resources for review, not newly approved official branding. Use accurate, approved copy and have new promotional material reviewed before publication.
+
+## Which file do I need?
+
+| File label | What it is for |
+|---|---|
+| **PNG — save or upload** | A ready-rendered picture for social media, Discord, or previews. If it contains placeholders, finish the editable template first. |
+| **SVG — edit and customize** | The editable graphics master. Open in a vector editor such as Inkscape to add your picture, change text or export a finished PNG. |
+| **DOCX (Word) — edit stationery** | Add your name, contact information and correspondence in Word or a compatible editor. |
+| **PDF — view or print** | A fixed-layout document or preview. Check print requirements before commercial printing. |
+| **ZIP — download a bundle** | A collection of files. Extract it before opening or editing the individual assets. |
+
+[Simple step-by-step download and editing instructions](GET-STARTED.md)
+
 ## Make your own announcement
+
+**Intended use:** Choose a layout, download its SVG master, add your own approved photo or artwork in the open space, replace the sample text, then export a finished PNG for posting. The PNG shown here is a preview, not a completed announcement.
 
 <table>
 <tr><td width="33%" align="center" valign="top"><a href="visual/vitruveo.md#announcements--add-your-own-picture"><img src="https://raw.githubusercontent.com/UNI-ASYNC/VTRU-brand/main/v2/supplemental/vitruveo/Announcements/vitruveo-announcement-headline-first.png" width="220" alt="headline-first"></a><br><b>headline first</b><br><a href="https://github.com/UNI-ASYNC/VTRU-brand/blob/main/v2/supplemental/vitruveo/Announcements/vitruveo-announcement-headline-first.svg">SVG — edit and add picture</a><br><a href="https://github.com/UNI-ASYNC/VTRU-brand/blob/main/v2/supplemental/vitruveo/Announcements/vitruveo-announcement-headline-first.png">PNG — preview image</a></td><td width="33%" align="center" valign="top"><a href="visual/vitruveo.md#announcements--add-your-own-picture"><img src="https://raw.githubusercontent.com/UNI-ASYNC/VTRU-brand/main/v2/supplemental/vitruveo/Announcements/vitruveo-announcement-image-first.png" width="220" alt="image-first"></a><br><b>image first</b><br><a href="https://github.com/UNI-ASYNC/VTRU-brand/blob/main/v2/supplemental/vitruveo/Announcements/vitruveo-announcement-image-first.svg">SVG — edit and add picture</a><br><a href="https://github.com/UNI-ASYNC/VTRU-brand/blob/main/v2/supplemental/vitruveo/Announcements/vitruveo-announcement-image-first.png">PNG — preview image</a></td><td width="33%" align="center" valign="top"><a href="visual/vitruveo.md#announcements--add-your-own-picture"><img src="https://raw.githubusercontent.com/UNI-ASYNC/VTRU-brand/main/v2/supplemental/vitruveo/Announcements/vitruveo-announcement-side-image.png" width="220" alt="side-image"></a><br><b>side image</b><br><a href="https://github.com/UNI-ASYNC/VTRU-brand/blob/main/v2/supplemental/vitruveo/Announcements/vitruveo-announcement-side-image.svg">SVG — edit and add picture</a><br><a href="https://github.com/UNI-ASYNC/VTRU-brand/blob/main/v2/supplemental/vitruveo/Announcements/vitruveo-announcement-side-image.png">PNG — preview image</a></td></tr>
 </table>
 
 ## Browse by brand — click any picture
+
+**Editable templates:** announcements, document headers, stationery and profile images. **Discord emojis and stickers:** custom reactions and community graphics for server uploads after review. **Social banners:** covers and headers sized for social platforms; use the editable master to personalize them, then check the crop before uploading.
 
 ### Vitruveo
 
@@ -52,21 +74,11 @@
 
 ## Combined ecosystem and original branding
 
+**Combined templates:** promote multiple ecosystem projects together. **Original logo artwork:** use the supplied marks as the starting point for your own designs; choose the appropriate logo variant for the background.
+
 <table>
 <tr><td width="33%" align="center" valign="top"><a href="visual/ecosystem.md"><img src="https://raw.githubusercontent.com/UNI-ASYNC/VTRU-brand/main/v2/previews/social-01-ecosystem-four-brands-contact-sheet.png" width="220" alt="Four-brand templates"></a><br><b>Four-brand templates</b><br>PNG / SVG — browse files</td><td width="33%" align="center" valign="top"><a href="visual/ecosystem.md"><img src="https://raw.githubusercontent.com/UNI-ASYNC/VTRU-brand/main/v2/previews/social-02-ecosystem-five-brands-contact-sheet.png" width="220" alt="Five-brand templates"></a><br><b>Five-brand templates</b><br>PNG / SVG — browse files</td><td width="33%" align="center" valign="top"><a href="gallery/source-brand-marks.md"><img src="https://raw.githubusercontent.com/UNI-ASYNC/VTRU-brand/main/source-brand-kits/unpacked/vitruveo/vitruveo-logomark.png" width="220" alt="Original logo artwork"></a><br><b>Original logo artwork</b><br>PNG / SVG — browse files</td></tr>
 </table>
-
-## Which file do I need?
-
-| File | What to do with it |
-|---|---|
-| **PNG** | Save the picture and upload it to Discord or social media. Not the editable master. |
-| **SVG** | Open in a graphics editor such as Inkscape to change text or add your own picture. Export to PNG when finished. |
-| **DOCX (Word)** | Open in Word or a compatible editor to personalize stationery. |
-| **PDF** | View or print the fixed layout. |
-| **ZIP** | Download a bundle, then extract it before editing. |
-
-[Simple download and editing instructions](GET-STARTED.md)
 
 ## Review status
 
