@@ -1,0 +1,632 @@
+[
+  {
+    "brand": "Vertical Foundation",
+    "slug": "vertical-foundation",
+    "asset_name": "foundation",
+    "source_sheet": "a_clean_vector_style_emoji_sheet_on_a_transparent_2_batch_2.png",
+    "emoji_png_128": "vertical-foundation/emoji-png-128/foundation.png",
+    "sticker_png_320": "vertical-foundation/sticker-png-320/foundation.png",
+    "source_png": "vertical-foundation/source-png/foundation.png"
+  },
+  {
+    "brand": "Vertical Foundation",
+    "slug": "vertical-foundation",
+    "asset_name": "connect",
+    "source_sheet": "a_clean_vector_style_emoji_sheet_on_a_transparent_2_batch_2.png",
+    "emoji_png_128": "vertical-foundation/emoji-png-128/connect.png",
+    "sticker_png_320": "vertical-foundation/sticker-png-320/connect.png",
+    "source_png": "vertical-foundation/source-png/connect.png"
+  },
+  {
+    "brand": "Vertical Foundation",
+    "slug": "vertical-foundation",
+    "asset_name": "grant",
+    "source_sheet": "a_clean_vector_style_emoji_sheet_on_a_transparent_2_batch_2.png",
+    "emoji_png_128": "vertical-foundation/emoji-png-128/grant.png",
+    "sticker_png_320": "vertical-foundation/sticker-png-320/grant.png",
+    "source_png": "vertical-foundation/source-png/grant.png"
+  },
+  {
+    "brand": "Vertical Foundation",
+    "slug": "vertical-foundation",
+    "asset_name": "milestone",
+    "source_sheet": "a_clean_vector_style_emoji_sheet_on_a_transparent_2_batch_2.png",
+    "emoji_png_128": "vertical-foundation/emoji-png-128/milestone.png",
+    "sticker_png_320": "vertical-foundation/sticker-png-320/milestone.png",
+    "source_png": "vertical-foundation/source-png/milestone.png"
+  },
+  {
+    "brand": "Vertical Foundation",
+    "slug": "vertical-foundation",
+    "asset_name": "governance",
+    "source_sheet": "a_clean_vector_style_emoji_sheet_on_a_transparent_2_batch_2.png",
+    "emoji_png_128": "vertical-foundation/emoji-png-128/governance.png",
+    "sticker_png_320": "vertical-foundation/sticker-png-320/governance.png",
+    "source_png": "vertical-foundation/source-png/governance.png"
+  },
+  {
+    "brand": "Vertical Foundation",
+    "slug": "vertical-foundation",
+    "asset_name": "community",
+    "source_sheet": "a_clean_vector_style_emoji_sheet_on_a_transparent_2_batch_2.png",
+    "emoji_png_128": "vertical-foundation/emoji-png-128/community.png",
+    "sticker_png_320": "vertical-foundation/sticker-png-320/community.png",
+    "source_png": "vertical-foundation/source-png/community.png"
+  },
+  {
+    "brand": "Vertical Foundation",
+    "slug": "vertical-foundation",
+    "asset_name": "roadmap",
+    "source_sheet": "a_clean_vector_style_emoji_sheet_on_a_transparent_2_batch_2.png",
+    "emoji_png_128": "vertical-foundation/emoji-png-128/roadmap.png",
+    "sticker_png_320": "vertical-foundation/sticker-png-320/roadmap.png",
+    "source_png": "vertical-foundation/source-png/roadmap.png"
+  },
+  {
+    "brand": "Vertical Foundation",
+    "slug": "vertical-foundation",
+    "asset_name": "approval",
+    "source_sheet": "a_clean_vector_style_emoji_sheet_on_a_transparent_2_batch_2.png",
+    "emoji_png_128": "vertical-foundation/emoji-png-128/approval.png",
+    "sticker_png_320": "vertical-foundation/sticker-png-320/approval.png",
+    "source_png": "vertical-foundation/source-png/approval.png"
+  },
+  {
+    "brand": "Vertical Foundation",
+    "slug": "vertical-foundation",
+    "asset_name": "announcement",
+    "source_sheet": "a_clean_vector_style_emoji_sheet_on_a_transparent_2_batch_2.png",
+    "emoji_png_128": "vertical-foundation/emoji-png-128/announcement.png",
+    "sticker_png_320": "vertical-foundation/sticker-png-320/announcement.png",
+    "source_png": "vertical-foundation/source-png/announcement.png"
+  },
+  {
+    "brand": "Vertical Foundation",
+    "slug": "vertical-foundation",
+    "asset_name": "impact",
+    "source_sheet": "a_clean_vector_style_emoji_sheet_on_a_transparent_2_batch_2.png",
+    "emoji_png_128": "vertical-foundation/emoji-png-128/impact.png",
+    "sticker_png_320": "vertical-foundation/sticker-png-320/impact.png",
+    "source_png": "vertical-foundation/source-png/impact.png"
+  },
+  {
+    "brand": "Vertical Foundation",
+    "slug": "vertical-foundation",
+    "asset_name": "verified_badge",
+    "source_sheet": "neon_community_progress_sticker_sheet.png",
+    "emoji_png_128": "vertical-foundation/emoji-png-128/verified_badge.png",
+    "sticker_png_320": "vertical-foundation/sticker-png-320/verified_badge.png",
+    "source_png": "vertical-foundation/source-png/verified_badge.png"
+  },
+  {
+    "brand": "Vertical Foundation",
+    "slug": "vertical-foundation",
+    "asset_name": "megaphone",
+    "source_sheet": "neon_community_progress_sticker_sheet.png",
+    "emoji_png_128": "vertical-foundation/emoji-png-128/megaphone.png",
+    "sticker_png_320": "vertical-foundation/sticker-png-320/megaphone.png",
+    "source_png": "vertical-foundation/source-png/megaphone.png"
+  },
+  {
+    "brand": "Vertical Foundation",
+    "slug": "vertical-foundation",
+    "asset_name": "progress_peak",
+    "source_sheet": "neon_community_progress_sticker_sheet.png",
+    "emoji_png_128": "vertical-foundation/emoji-png-128/progress_peak.png",
+    "sticker_png_320": "vertical-foundation/sticker-png-320/progress_peak.png",
+    "source_png": "vertical-foundation/source-png/progress_peak.png"
+  },
+  {
+    "brand": "Vertical Foundation",
+    "slug": "vertical-foundation",
+    "asset_name": "community_circle",
+    "source_sheet": "neon_community_progress_sticker_sheet.png",
+    "emoji_png_128": "vertical-foundation/emoji-png-128/community_circle.png",
+    "sticker_png_320": "vertical-foundation/sticker-png-320/community_circle.png",
+    "source_png": "vertical-foundation/source-png/community_circle.png"
+  },
+  {
+    "brand": "Vitruveo",
+    "slug": "vitruveo",
+    "asset_name": "network_hub",
+    "source_sheet": "a_clean_high_contrast_neon_vector_emoji_sticker_s_3_batch_3.png",
+    "emoji_png_128": "vitruveo/emoji-png-128/network_hub.png",
+    "sticker_png_320": "vitruveo/sticker-png-320/network_hub.png",
+    "source_png": "vitruveo/source-png/network_hub.png"
+  },
+  {
+    "brand": "Vitruveo",
+    "slug": "vitruveo",
+    "asset_name": "validated_shield",
+    "source_sheet": "a_clean_high_contrast_neon_vector_emoji_sticker_s_3_batch_3.png",
+    "emoji_png_128": "vitruveo/emoji-png-128/validated_shield.png",
+    "sticker_png_320": "vitruveo/sticker-png-320/validated_shield.png",
+    "source_png": "vitruveo/source-png/validated_shield.png"
+  },
+  {
+    "brand": "Vitruveo",
+    "slug": "vitruveo",
+    "asset_name": "block_stack",
+    "source_sheet": "a_clean_high_contrast_neon_vector_emoji_sticker_s_3_batch_3.png",
+    "emoji_png_128": "vitruveo/emoji-png-128/block_stack.png",
+    "sticker_png_320": "vitruveo/sticker-png-320/block_stack.png",
+    "source_png": "vitruveo/source-png/block_stack.png"
+  },
+  {
+    "brand": "Vitruveo",
+    "slug": "vitruveo",
+    "asset_name": "chain_link",
+    "source_sheet": "a_clean_high_contrast_neon_vector_emoji_sticker_s_3_batch_3.png",
+    "emoji_png_128": "vitruveo/emoji-png-128/chain_link.png",
+    "sticker_png_320": "vitruveo/sticker-png-320/chain_link.png",
+    "source_png": "vitruveo/source-png/chain_link.png"
+  },
+  {
+    "brand": "Vitruveo",
+    "slug": "vitruveo",
+    "asset_name": "build_tools",
+    "source_sheet": "a_clean_high_contrast_neon_vector_emoji_sticker_s_3_batch_3.png",
+    "emoji_png_128": "vitruveo/emoji-png-128/build_tools.png",
+    "sticker_png_320": "vitruveo/sticker-png-320/build_tools.png",
+    "source_png": "vitruveo/source-png/build_tools.png"
+  },
+  {
+    "brand": "Vitruveo",
+    "slug": "vitruveo",
+    "asset_name": "sync_cube",
+    "source_sheet": "a_clean_high_contrast_neon_vector_emoji_sticker_s_3_batch_3.png",
+    "emoji_png_128": "vitruveo/emoji-png-128/sync_cube.png",
+    "sticker_png_320": "vitruveo/sticker-png-320/sync_cube.png",
+    "source_png": "vitruveo/source-png/sync_cube.png"
+  },
+  {
+    "brand": "Vitruveo",
+    "slug": "vitruveo",
+    "asset_name": "launch_rocket",
+    "source_sheet": "a_clean_high_contrast_neon_vector_emoji_sticker_s_3_batch_3.png",
+    "emoji_png_128": "vitruveo/emoji-png-128/launch_rocket.png",
+    "sticker_png_320": "vitruveo/sticker-png-320/launch_rocket.png",
+    "source_png": "vitruveo/source-png/launch_rocket.png"
+  },
+  {
+    "brand": "Vitruveo",
+    "slug": "vitruveo",
+    "asset_name": "secure_lock",
+    "source_sheet": "a_clean_high_contrast_neon_vector_emoji_sticker_s_3_batch_3.png",
+    "emoji_png_128": "vitruveo/emoji-png-128/secure_lock.png",
+    "sticker_png_320": "vitruveo/sticker-png-320/secure_lock.png",
+    "source_png": "vitruveo/source-png/secure_lock.png"
+  },
+  {
+    "brand": "Vitruveo",
+    "slug": "vitruveo",
+    "asset_name": "vote_box",
+    "source_sheet": "a_clean_high_contrast_neon_vector_emoji_sticker_s_3_batch_3.png",
+    "emoji_png_128": "vitruveo/emoji-png-128/vote_box.png",
+    "sticker_png_320": "vitruveo/sticker-png-320/vote_box.png",
+    "source_png": "vitruveo/source-png/vote_box.png"
+  },
+  {
+    "brand": "Vitruveo",
+    "slug": "vitruveo",
+    "asset_name": "signal_tower",
+    "source_sheet": "a_clean_high_contrast_neon_vector_emoji_sticker_s_3_batch_3.png",
+    "emoji_png_128": "vitruveo/emoji-png-128/signal_tower.png",
+    "sticker_png_320": "vitruveo/sticker-png-320/signal_tower.png",
+    "source_png": "vitruveo/source-png/signal_tower.png"
+  },
+  {
+    "brand": "Vitruveo",
+    "slug": "vitruveo",
+    "asset_name": "online_status",
+    "source_sheet": "neon_status_shield_building_and_network_icons.png",
+    "emoji_png_128": "vitruveo/emoji-png-128/online_status.png",
+    "sticker_png_320": "vitruveo/sticker-png-320/online_status.png",
+    "source_png": "vitruveo/source-png/online_status.png"
+  },
+  {
+    "brand": "Vitruveo",
+    "slug": "vitruveo",
+    "asset_name": "validated_shield_alt",
+    "source_sheet": "neon_status_shield_building_and_network_icons.png",
+    "emoji_png_128": "vitruveo/emoji-png-128/validated_shield_alt.png",
+    "sticker_png_320": "vitruveo/sticker-png-320/validated_shield_alt.png",
+    "source_png": "vitruveo/source-png/validated_shield_alt.png"
+  },
+  {
+    "brand": "Vitruveo",
+    "slug": "vitruveo",
+    "asset_name": "block_building",
+    "source_sheet": "neon_status_shield_building_and_network_icons.png",
+    "emoji_png_128": "vitruveo/emoji-png-128/block_building.png",
+    "sticker_png_320": "vitruveo/sticker-png-320/block_building.png",
+    "source_png": "vitruveo/source-png/block_building.png"
+  },
+  {
+    "brand": "Vitruveo",
+    "slug": "vitruveo",
+    "asset_name": "network_node",
+    "source_sheet": "neon_status_shield_building_and_network_icons.png",
+    "emoji_png_128": "vitruveo/emoji-png-128/network_node.png",
+    "sticker_png_320": "vitruveo/sticker-png-320/network_node.png",
+    "source_png": "vitruveo/source-png/network_node.png"
+  },
+  {
+    "brand": "Pretrend",
+    "slug": "pretrend",
+    "asset_name": "crash",
+    "source_sheet": "a_transparent_background_png_sticker_sheet_with_fo_9_batch_4.png",
+    "emoji_png_128": "pretrend/emoji-png-128/crash.png",
+    "sticker_png_320": "pretrend/sticker-png-320/crash.png",
+    "source_png": "pretrend/source-png/crash.png"
+  },
+  {
+    "brand": "Pretrend",
+    "slug": "pretrend",
+    "asset_name": "bear",
+    "source_sheet": "a_transparent_background_png_sticker_sheet_with_fo_9_batch_4.png",
+    "emoji_png_128": "pretrend/emoji-png-128/bear.png",
+    "sticker_png_320": "pretrend/sticker-png-320/bear.png",
+    "source_png": "pretrend/source-png/bear.png"
+  },
+  {
+    "brand": "Pretrend",
+    "slug": "pretrend",
+    "asset_name": "flat_range",
+    "source_sheet": "a_transparent_background_png_sticker_sheet_with_fo_9_batch_4.png",
+    "emoji_png_128": "pretrend/emoji-png-128/flat_range.png",
+    "sticker_png_320": "pretrend/sticker-png-320/flat_range.png",
+    "source_png": "pretrend/source-png/flat_range.png"
+  },
+  {
+    "brand": "Pretrend",
+    "slug": "pretrend",
+    "asset_name": "bull",
+    "source_sheet": "a_transparent_background_png_sticker_sheet_with_fo_9_batch_4.png",
+    "emoji_png_128": "pretrend/emoji-png-128/bull.png",
+    "sticker_png_320": "pretrend/sticker-png-320/bull.png",
+    "source_png": "pretrend/source-png/bull.png"
+  },
+  {
+    "brand": "Pretrend",
+    "slug": "pretrend",
+    "asset_name": "moon",
+    "source_sheet": "a_transparent_background_png_sticker_sheet_with_fo_9_batch_4.png",
+    "emoji_png_128": "pretrend/emoji-png-128/moon.png",
+    "sticker_png_320": "pretrend/sticker-png-320/moon.png",
+    "source_png": "pretrend/source-png/moon.png"
+  },
+  {
+    "brand": "Pretrend",
+    "slug": "pretrend",
+    "asset_name": "analysis",
+    "source_sheet": "a_transparent_background_png_sticker_sheet_with_fo_9_batch_4.png",
+    "emoji_png_128": "pretrend/emoji-png-128/analysis.png",
+    "sticker_png_320": "pretrend/sticker-png-320/analysis.png",
+    "source_png": "pretrend/source-png/analysis.png"
+  },
+  {
+    "brand": "Pretrend",
+    "slug": "pretrend",
+    "asset_name": "resolve",
+    "source_sheet": "a_transparent_background_png_sticker_sheet_with_fo_9_batch_4.png",
+    "emoji_png_128": "pretrend/emoji-png-128/resolve.png",
+    "sticker_png_320": "pretrend/sticker-png-320/resolve.png",
+    "source_png": "pretrend/source-png/resolve.png"
+  },
+  {
+    "brand": "Pretrend",
+    "slug": "pretrend",
+    "asset_name": "volatility",
+    "source_sheet": "a_transparent_background_png_sticker_sheet_with_fo_9_batch_4.png",
+    "emoji_png_128": "pretrend/emoji-png-128/volatility.png",
+    "sticker_png_320": "pretrend/sticker-png-320/volatility.png",
+    "source_png": "pretrend/source-png/volatility.png"
+  },
+  {
+    "brand": "Pretrend",
+    "slug": "pretrend",
+    "asset_name": "momentum",
+    "source_sheet": "a_transparent_background_png_sticker_sheet_with_fo_9_batch_4.png",
+    "emoji_png_128": "pretrend/emoji-png-128/momentum.png",
+    "sticker_png_320": "pretrend/sticker-png-320/momentum.png",
+    "source_png": "pretrend/source-png/momentum.png"
+  },
+  {
+    "brand": "Pretrend",
+    "slug": "pretrend",
+    "asset_name": "target",
+    "source_sheet": "a_transparent_background_png_sticker_sheet_with_fo_9_batch_4.png",
+    "emoji_png_128": "pretrend/emoji-png-128/target.png",
+    "sticker_png_320": "pretrend/sticker-png-320/target.png",
+    "source_png": "pretrend/source-png/target.png"
+  },
+  {
+    "brand": "Pretrend",
+    "slug": "pretrend",
+    "asset_name": "bull_run",
+    "source_sheet": "neon_bull_and_bear_market_sticker_sheet.png",
+    "emoji_png_128": "pretrend/emoji-png-128/bull_run.png",
+    "sticker_png_320": "pretrend/sticker-png-320/bull_run.png",
+    "source_png": "pretrend/source-png/bull_run.png"
+  },
+  {
+    "brand": "Pretrend",
+    "slug": "pretrend",
+    "asset_name": "bear_drop",
+    "source_sheet": "neon_bull_and_bear_market_sticker_sheet.png",
+    "emoji_png_128": "pretrend/emoji-png-128/bear_drop.png",
+    "sticker_png_320": "pretrend/sticker-png-320/bear_drop.png",
+    "source_png": "pretrend/source-png/bear_drop.png"
+  },
+  {
+    "brand": "Pretrend",
+    "slug": "pretrend",
+    "asset_name": "trend_chart",
+    "source_sheet": "neon_bull_and_bear_market_sticker_sheet.png",
+    "emoji_png_128": "pretrend/emoji-png-128/trend_chart.png",
+    "sticker_png_320": "pretrend/sticker-png-320/trend_chart.png",
+    "source_png": "pretrend/source-png/trend_chart.png"
+  },
+  {
+    "brand": "Pretrend",
+    "slug": "pretrend",
+    "asset_name": "resolved_target",
+    "source_sheet": "neon_bull_and_bear_market_sticker_sheet.png",
+    "emoji_png_128": "pretrend/emoji-png-128/resolved_target.png",
+    "sticker_png_320": "pretrend/sticker-png-320/resolved_target.png",
+    "source_png": "pretrend/source-png/resolved_target.png"
+  },
+  {
+    "brand": "AI Wars",
+    "slug": "ai-wars",
+    "asset_name": "battle",
+    "source_sheet": "a_clean_transparent_background_png_sticker_grid_n_4_batch_4.png",
+    "emoji_png_128": "ai-wars/emoji-png-128/battle.png",
+    "sticker_png_320": "ai-wars/sticker-png-320/battle.png",
+    "source_png": "ai-wars/source-png/battle.png"
+  },
+  {
+    "brand": "AI Wars",
+    "slug": "ai-wars",
+    "asset_name": "victory",
+    "source_sheet": "a_clean_transparent_background_png_sticker_grid_n_4_batch_4.png",
+    "emoji_png_128": "ai-wars/emoji-png-128/victory.png",
+    "sticker_png_320": "ai-wars/sticker-png-320/victory.png",
+    "source_png": "ai-wars/source-png/victory.png"
+  },
+  {
+    "brand": "AI Wars",
+    "slug": "ai-wars",
+    "asset_name": "strategy",
+    "source_sheet": "a_clean_transparent_background_png_sticker_grid_n_4_batch_4.png",
+    "emoji_png_128": "ai-wars/emoji-png-128/strategy.png",
+    "sticker_png_320": "ai-wars/sticker-png-320/strategy.png",
+    "source_png": "ai-wars/source-png/strategy.png"
+  },
+  {
+    "brand": "AI Wars",
+    "slug": "ai-wars",
+    "asset_name": "energy",
+    "source_sheet": "a_clean_transparent_background_png_sticker_grid_n_4_batch_4.png",
+    "emoji_png_128": "ai-wars/emoji-png-128/energy.png",
+    "sticker_png_320": "ai-wars/sticker-png-320/energy.png",
+    "source_png": "ai-wars/source-png/energy.png"
+  },
+  {
+    "brand": "AI Wars",
+    "slug": "ai-wars",
+    "asset_name": "reward",
+    "source_sheet": "a_clean_transparent_background_png_sticker_grid_n_4_batch_4.png",
+    "emoji_png_128": "ai-wars/emoji-png-128/reward.png",
+    "sticker_png_320": "ai-wars/sticker-png-320/reward.png",
+    "source_png": "ai-wars/source-png/reward.png"
+  },
+  {
+    "brand": "AI Wars",
+    "slug": "ai-wars",
+    "asset_name": "defend",
+    "source_sheet": "a_clean_transparent_background_png_sticker_grid_n_4_batch_4.png",
+    "emoji_png_128": "ai-wars/emoji-png-128/defend.png",
+    "sticker_png_320": "ai-wars/sticker-png-320/defend.png",
+    "source_png": "ai-wars/source-png/defend.png"
+  },
+  {
+    "brand": "AI Wars",
+    "slug": "ai-wars",
+    "asset_name": "defeat",
+    "source_sheet": "a_clean_transparent_background_png_sticker_grid_n_4_batch_4.png",
+    "emoji_png_128": "ai-wars/emoji-png-128/defeat.png",
+    "sticker_png_320": "ai-wars/sticker-png-320/defeat.png",
+    "source_png": "ai-wars/source-png/defeat.png"
+  },
+  {
+    "brand": "AI Wars",
+    "slug": "ai-wars",
+    "asset_name": "gg_fistbump",
+    "source_sheet": "a_clean_transparent_background_png_sticker_grid_n_4_batch_4.png",
+    "emoji_png_128": "ai-wars/emoji-png-128/gg_fistbump.png",
+    "sticker_png_320": "ai-wars/sticker-png-320/gg_fistbump.png",
+    "source_png": "ai-wars/source-png/gg_fistbump.png"
+  },
+  {
+    "brand": "AI Wars",
+    "slug": "ai-wars",
+    "asset_name": "ready",
+    "source_sheet": "a_clean_transparent_background_png_sticker_grid_n_4_batch_4.png",
+    "emoji_png_128": "ai-wars/emoji-png-128/ready.png",
+    "sticker_png_320": "ai-wars/sticker-png-320/ready.png",
+    "source_png": "ai-wars/source-png/ready.png"
+  },
+  {
+    "brand": "AI Wars",
+    "slug": "ai-wars",
+    "asset_name": "respawn",
+    "source_sheet": "a_clean_transparent_background_png_sticker_grid_n_4_batch_4.png",
+    "emoji_png_128": "ai-wars/emoji-png-128/respawn.png",
+    "sticker_png_320": "ai-wars/sticker-png-320/respawn.png",
+    "source_png": "ai-wars/source-png/respawn.png"
+  },
+  {
+    "brand": "AI Wars",
+    "slug": "ai-wars",
+    "asset_name": "trophy",
+    "source_sheet": "neon_sci_fi_victory_and_battle_icons.png",
+    "emoji_png_128": "ai-wars/emoji-png-128/trophy.png",
+    "sticker_png_320": "ai-wars/sticker-png-320/trophy.png",
+    "source_png": "ai-wars/source-png/trophy.png"
+  },
+  {
+    "brand": "AI Wars",
+    "slug": "ai-wars",
+    "asset_name": "defeat_wreck",
+    "source_sheet": "neon_sci_fi_victory_and_battle_icons.png",
+    "emoji_png_128": "ai-wars/emoji-png-128/defeat_wreck.png",
+    "sticker_png_320": "ai-wars/sticker-png-320/defeat_wreck.png",
+    "source_png": "ai-wars/source-png/defeat_wreck.png"
+  },
+  {
+    "brand": "AI Wars",
+    "slug": "ai-wars",
+    "asset_name": "battle_ready",
+    "source_sheet": "neon_sci_fi_victory_and_battle_icons.png",
+    "emoji_png_128": "ai-wars/emoji-png-128/battle_ready.png",
+    "sticker_png_320": "ai-wars/sticker-png-320/battle_ready.png",
+    "source_png": "ai-wars/source-png/battle_ready.png"
+  },
+  {
+    "brand": "AI Wars",
+    "slug": "ai-wars",
+    "asset_name": "gg",
+    "source_sheet": "neon_sci_fi_victory_and_battle_icons.png",
+    "emoji_png_128": "ai-wars/emoji-png-128/gg.png",
+    "sticker_png_320": "ai-wars/sticker-png-320/gg.png",
+    "source_png": "ai-wars/source-png/gg.png"
+  },
+  {
+    "brand": "VTRU Scope",
+    "slug": "vtru-scope",
+    "asset_name": "growth",
+    "source_sheet": "a_clean_vector_style_icon_sheet_on_a_transparent_c_5_batch_5.png",
+    "emoji_png_128": "vtru-scope/emoji-png-128/growth.png",
+    "sticker_png_320": "vtru-scope/sticker-png-320/growth.png",
+    "source_png": "vtru-scope/source-png/growth.png"
+  },
+  {
+    "brand": "VTRU Scope",
+    "slug": "vtru-scope",
+    "asset_name": "search",
+    "source_sheet": "a_clean_vector_style_icon_sheet_on_a_transparent_c_5_batch_5.png",
+    "emoji_png_128": "vtru-scope/emoji-png-128/search.png",
+    "sticker_png_320": "vtru-scope/sticker-png-320/search.png",
+    "source_png": "vtru-scope/source-png/search.png"
+  },
+  {
+    "brand": "VTRU Scope",
+    "slug": "vtru-scope",
+    "asset_name": "signal",
+    "source_sheet": "a_clean_vector_style_icon_sheet_on_a_transparent_c_5_batch_5.png",
+    "emoji_png_128": "vtru-scope/emoji-png-128/signal.png",
+    "sticker_png_320": "vtru-scope/sticker-png-320/signal.png",
+    "source_png": "vtru-scope/source-png/signal.png"
+  },
+  {
+    "brand": "VTRU Scope",
+    "slug": "vtru-scope",
+    "asset_name": "report",
+    "source_sheet": "a_clean_vector_style_icon_sheet_on_a_transparent_c_5_batch_5.png",
+    "emoji_png_128": "vtru-scope/emoji-png-128/report.png",
+    "sticker_png_320": "vtru-scope/sticker-png-320/report.png",
+    "source_png": "vtru-scope/source-png/report.png"
+  },
+  {
+    "brand": "VTRU Scope",
+    "slug": "vtru-scope",
+    "asset_name": "speed",
+    "source_sheet": "a_clean_vector_style_icon_sheet_on_a_transparent_c_5_batch_5.png",
+    "emoji_png_128": "vtru-scope/emoji-png-128/speed.png",
+    "sticker_png_320": "vtru-scope/sticker-png-320/speed.png",
+    "source_png": "vtru-scope/source-png/speed.png"
+  },
+  {
+    "brand": "VTRU Scope",
+    "slug": "vtru-scope",
+    "asset_name": "filter",
+    "source_sheet": "a_clean_vector_style_icon_sheet_on_a_transparent_c_5_batch_5.png",
+    "emoji_png_128": "vtru-scope/emoji-png-128/filter.png",
+    "sticker_png_320": "vtru-scope/sticker-png-320/filter.png",
+    "source_png": "vtru-scope/source-png/filter.png"
+  },
+  {
+    "brand": "VTRU Scope",
+    "slug": "vtru-scope",
+    "asset_name": "compare",
+    "source_sheet": "a_clean_vector_style_icon_sheet_on_a_transparent_c_5_batch_5.png",
+    "emoji_png_128": "vtru-scope/emoji-png-128/compare.png",
+    "sticker_png_320": "vtru-scope/sticker-png-320/compare.png",
+    "source_png": "vtru-scope/source-png/compare.png"
+  },
+  {
+    "brand": "VTRU Scope",
+    "slug": "vtru-scope",
+    "asset_name": "insight",
+    "source_sheet": "a_clean_vector_style_icon_sheet_on_a_transparent_c_5_batch_5.png",
+    "emoji_png_128": "vtru-scope/emoji-png-128/insight.png",
+    "sticker_png_320": "vtru-scope/sticker-png-320/insight.png",
+    "source_png": "vtru-scope/source-png/insight.png"
+  },
+  {
+    "brand": "VTRU Scope",
+    "slug": "vtru-scope",
+    "asset_name": "alert",
+    "source_sheet": "a_clean_vector_style_icon_sheet_on_a_transparent_c_5_batch_5.png",
+    "emoji_png_128": "vtru-scope/emoji-png-128/alert.png",
+    "sticker_png_320": "vtru-scope/sticker-png-320/alert.png",
+    "source_png": "vtru-scope/source-png/alert.png"
+  },
+  {
+    "brand": "VTRU Scope",
+    "slug": "vtru-scope",
+    "asset_name": "verified",
+    "source_sheet": "a_clean_vector_style_icon_sheet_on_a_transparent_c_5_batch_5.png",
+    "emoji_png_128": "vtru-scope/emoji-png-128/verified.png",
+    "sticker_png_320": "vtru-scope/sticker-png-320/verified.png",
+    "source_png": "vtru-scope/source-png/verified.png"
+  },
+  {
+    "brand": "VTRU Scope",
+    "slug": "vtru-scope",
+    "asset_name": "live_data",
+    "source_sheet": "neon_data_icon_sticker_sheet.png",
+    "emoji_png_128": "vtru-scope/emoji-png-128/live_data.png",
+    "sticker_png_320": "vtru-scope/sticker-png-320/live_data.png",
+    "source_png": "vtru-scope/source-png/live_data.png"
+  },
+  {
+    "brand": "VTRU Scope",
+    "slug": "vtru-scope",
+    "asset_name": "verified_badge",
+    "source_sheet": "neon_data_icon_sticker_sheet.png",
+    "emoji_png_128": "vtru-scope/emoji-png-128/verified_badge.png",
+    "sticker_png_320": "vtru-scope/sticker-png-320/verified_badge.png",
+    "source_png": "vtru-scope/source-png/verified_badge.png"
+  },
+  {
+    "brand": "VTRU Scope",
+    "slug": "vtru-scope",
+    "asset_name": "alert_triangle",
+    "source_sheet": "neon_data_icon_sticker_sheet.png",
+    "emoji_png_128": "vtru-scope/emoji-png-128/alert_triangle.png",
+    "sticker_png_320": "vtru-scope/sticker-png-320/alert_triangle.png",
+    "source_png": "vtru-scope/source-png/alert_triangle.png"
+  },
+  {
+    "brand": "VTRU Scope",
+    "slug": "vtru-scope",
+    "asset_name": "insight_bulb",
+    "source_sheet": "neon_data_icon_sticker_sheet.png",
+    "emoji_png_128": "vtru-scope/emoji-png-128/insight_bulb.png",
+    "sticker_png_320": "vtru-scope/sticker-png-320/insight_bulb.png",
+    "source_png": "vtru-scope/source-png/insight_bulb.png"
+  }
+]
