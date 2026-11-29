@@ -2,12 +2,16 @@
 
 **Scope reviewed:** November 28, 2026. This handoff covers the delivered branding assets and their implementation, not a product-readiness audit or a website redevelopment backlog.
 
+## Start with the unified library
+
+[Visual gallery](PROMOTIONAL-GALLERY.md) · [Beginner's guide](GET-STARTED.md) · [Master inventory](MASTER-INVENTORY.md). The version labels below are for provenance, not blanket approval or rejection.
+
 ## Choose the collection
 
 | Collection | Purpose | Resources |
 | --- | --- | --- |
 | Original source kits | Supplied artwork for Vitruveo, Vertical Foundation, Pretrend, AI Wars and VTRU Scope | [Source artwork](source-brand-kits/) |
-| V1 | Preserved design proposals, including neon artwork, decorative elements and proposed copy; not official legacy artwork or approved marketing | [Gallery](GALLERY.md) · [Downloads](downloads/README.md) · [Frozen snapshot](https://github.com/UNI-ASYNC/VTRU-brand/tree/v1.0.0) |
+| V1 | Extended promotional resources, including intentionally created community graphics and editable layouts; unsolicited decorative additions are rejected separately | [Gallery](GALLERY.md) · [Downloads](downloads/README.md) · [Frozen snapshot](https://github.com/UNI-ASYNC/VTRU-brand/tree/v1.0.0) |
 | V2 | Current general-template collection with supplied marks, sourced wording or editable fields, and open areas for owner-supplied imagery | [Overview](v2/README.md) · [Gallery](v2/GALLERY.md) · [Usage guide](v2/USAGE-GUIDE.md) · [Downloads](downloads/v2/README.md) |
 
 See [versions and provenance](VERSIONS.md) for the distinction. V1 and V2 refer to branding collection revisions, not blockchain protocol versions.
@@ -21,7 +25,7 @@ See [versions and provenance](VERSIONS.md) for the distinction. V1 and V2 refer 
 
 ## Implementation checklist
 
-- [ ] Select the appropriate brand, collection, platform and canvas from the galleries. Use V2 for general working templates; use V1 proposals only after design approval.
+- [ ] Select the appropriate brand, collection, platform and canvas from the galleries. Use the unified gallery to select editable layouts from either revision. Review community designs before publication; remove rejected decorative additions.
 - [ ] Confirm artwork and copy with the responsible brand owner before publication. Recheck dated source wording or omit it. Replace functional placeholders with approved content; do not invent product claims or slogans.
 - [ ] Preserve original logo geometry, lettering, proportions and colors. Add approved imagery in the V2 artwork area; neutral typography and white canvases are working choices, not a new official palette.
 - [ ] Edit SVG masters for image layouts and DOCX masters for stationery. Export at the intended dimensions and check actual platform crop, legibility and contrast. Keep V1 neon shared background files with their relative SVG references.
