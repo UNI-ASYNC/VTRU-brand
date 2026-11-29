@@ -2,8 +2,6 @@
 
 [Back to the front page](README.md) · [How to download and edit](GET-STARTED.md)
 
-[Discord Neon Static Volume 3](discord-volume-3/README.md)
-
 **Click any picture to enlarge it.** Under each picture: **PNG** = save/upload the image; **SVG** = edit the design and add pictures or text; **Word (DOCX)** = edit stationery; **PDF** = fixed print/preview. On a GitHub file page, use Download raw file. New designs await group review. Rejected decorative additions must be removed before publishing affected designs.
 
 ## Vitruveo
@@ -20,15 +18,11 @@
 
 ## Pretrend
 
-[Neon Motion Volume 2 — animated emojis and larger stickers](discord-volume-2/pretrend/README.md)
-
 [![Pretrend editable templates](v2/previews/supplemental-pretrend-contact-sheet.png)](visual/pretrend.md)
 
 **[See every Pretrend design, with file types and download links](visual/pretrend.md)**
 
 ## AI Wars
-
-[Neon Motion Volume 2 — animated emojis and larger stickers](discord-volume-2/aiwars/README.md)
 
 [![AI Wars editable templates](v2/previews/supplemental-aiwars-contact-sheet.png)](visual/aiwars.md)
 

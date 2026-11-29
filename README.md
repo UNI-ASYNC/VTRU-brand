@@ -22,23 +22,15 @@ The templates, emojis and stickers are community-created resources for review, n
 
 ## Discord artwork — all volumes
 
-Click a preview to open its gallery. **PNG = static emoji or sticker; GIF = animated emoji.** Original designs and all subsequent volumes remain separate. New community artwork awaits review; exact website palette and generated marks have not been verified.
+Click a preview to open its gallery. **PNG = static emoji or sticker; GIF = animated emoji.** New community artwork awaits review. [Verified source-mark colors](BRAND-COLORS.md).
 
 ### Volume 1 — original Discord collection
 
 <table><tr><td align="center"><a href="visual/vitruveo.md#discord-emojis--uploadable-reactions"><img width="155" src="brand-system/07-Previews-and-Contact-Sheets/vitruveo-discord-contact-sheet.png" alt="Vitruveo"></a><br><b>Vitruveo</b><br>Original PNGs</td><td align="center"><a href="visual/verticalfoundation.md#discord-emojis--uploadable-reactions"><img width="155" src="brand-system/07-Previews-and-Contact-Sheets/verticalfoundation-discord-contact-sheet.png" alt="Vertical Foundation"></a><br><b>Vertical Foundation</b><br>Original PNGs</td><td align="center"><a href="visual/pretrend.md#discord-emojis--uploadable-reactions"><img width="155" src="brand-system/07-Previews-and-Contact-Sheets/pretrend-discord-contact-sheet.png" alt="Pretrend"></a><br><b>Pretrend</b><br>Original PNGs</td><td align="center"><a href="visual/aiwars.md#discord-emojis--uploadable-reactions"><img width="155" src="brand-system/07-Previews-and-Contact-Sheets/aiwars-discord-contact-sheet.png" alt="AI Wars"></a><br><b>AI Wars</b><br>Original PNGs</td><td align="center"><a href="visual/vtruscope.md#discord-emojis--uploadable-reactions"><img width="155" src="brand-system/07-Previews-and-Contact-Sheets/vtruscope-discord-contact-sheet.png" alt="VTRU Scope"></a><br><b>VTRU Scope</b><br>Original PNGs</td></tr></table>
 
-### Volume 2 — Neon Motion
+### Neon collections — correction in progress
 
-<table><tr><td align="center"><a href="discord-volume-2/pretrend/README.md"><img width="128" src="discord-volume-2/pretrend/animated-emojis/pretrend_crash.gif" alt="Pretrend animation"></a><br><b>Pretrend</b><br>5 GIFs · 5 PNG stickers</td><td align="center"><a href="discord-volume-2/aiwars/README.md"><img width="128" src="discord-volume-2/aiwars/animated-emojis/aiwars_battle.gif" alt="AI Wars animation"></a><br><b>AI Wars</b><br>5 GIFs · 5 PNG stickers</td></tr></table>
-
-[Download Volume 2 ZIP](downloads/discord-neon-motion-volume-2.zip)
-
-### Volume 3 — Neon Static
-
-<table><tr><td align="center"><a href="discord-volume-3/vitruveo/README.md"><img width="155" src="discord-volume-3/vitruveo/sheets/sheet-1.png" alt="Vitruveo neon static preview"></a><br><b>Vitruveo</b><br>14 emojis · 14 stickers</td><td align="center"><a href="discord-volume-3/vertical-foundation/README.md"><img width="155" src="discord-volume-3/vertical-foundation/sheets/sheet-1.png" alt="Vertical Foundation neon static preview"></a><br><b>Vertical Foundation</b><br>14 emojis · 14 stickers</td><td align="center"><a href="discord-volume-3/pretrend/README.md"><img width="155" src="discord-volume-3/pretrend/sheets/sheet-1.png" alt="Pretrend neon static preview"></a><br><b>Pretrend</b><br>14 emojis · 14 stickers</td><td align="center"><a href="discord-volume-3/ai-wars/README.md"><img width="155" src="discord-volume-3/ai-wars/sheets/sheet-1.png" alt="AI Wars neon static preview"></a><br><b>AI Wars</b><br>14 emojis · 14 stickers</td><td align="center"><a href="discord-volume-3/vtru-scope/README.md"><img width="155" src="discord-volume-3/vtru-scope/sheets/sheet-1.png" alt="VTRU Scope neon static preview"></a><br><b>VTRU Scope</b><br>14 emojis · 14 stickers</td></tr></table>
-
-[Browse Volume 3](discord-volume-3/README.md)
+Earlier motion and static neon concepts have been withdrawn from recommended use because their colors or brand-like marks were not verified. Corrected replacements will use the supplied brand marks and [source-derived color reference](BRAND-COLORS.md). The original Discord collection remains available for review.
 
 ## Make your own announcement
 

@@ -11,3 +11,7 @@ V1's artwork, source files, reports, audits and ZIPs remain unchanged. The main 
 V2 is template authoring, not a new brand direction. Its blank working canvas and editable type placement are practical layout choices for existing imagery and copy. The five protected marks retain their supplied geometry, colors and lettering.
 
 The website copy inventory records the exact selected wording and source URLs, checked on November 14, 2026. New marketing claims must not be inferred from the templates.
+
+## Discord neon correction
+
+Volumes 2 and 3 are superseded design concepts, not approved promotional resources. They are preserved in the [archive](archive/superseded-discord/) and withdrawn from active galleries pending replacement. See [source-derived color reference](BRAND-COLORS.md).

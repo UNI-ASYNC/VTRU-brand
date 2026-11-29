@@ -1,7 +1,5 @@
 # AI Wars — visual asset gallery
 
-**[NEW: Neon Static Volume 3 — PNG emojis and stickers](../discord-volume-3/ai-wars/README.md)**
-
 **[NEW: Neon Motion Volume 2 — animated emojis and large stickers](../discord-volume-2/aiwars/README.md)**
 
 [Front page](../README.md) · [All brands](../PROMOTIONAL-GALLERY.md) · [Editing guide](../GET-STARTED.md)
