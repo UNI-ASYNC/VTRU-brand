@@ -4,7 +4,7 @@
 
 Static community artwork. PNG 128 × 128 = emoji upload; PNG 320 × 320 = sticker upload; source PNG = original raster cutout for design use. No editable SVGs. Verify official brand accuracy before approval. Discord controls display size.
 
-- Vitruveo: upload not yet present.
+- [Vitruveo — 14 designs](vitruveo/README.md)
 - [Vertical Foundation — 14 designs](vertical-foundation/README.md)
 - [Pretrend — 14 designs](pretrend/README.md)
 - [AI Wars — 14 designs](ai-wars/README.md)
@@ -12,4 +12,4 @@ Static community artwork. PNG 128 × 128 = emoji upload; PNG 320 × 320 = sticke
 
 [Original upload manifest (CSV)](manifest.csv) · [Original upload manifest (JSON)](manifest.json)
 
-The manifests describe the intended full pack, not proof that every file was uploaded. Vitruveo static assets are missing from this upload.
+All five brand folders are now present, with 70 designs in emoji, sticker and source PNG formats. The manifests record the original package paths.

@@ -1,5 +1,7 @@
 # Vitruveo — visual asset gallery
 
+**[NEW: Neon Static Volume 3 — PNG emojis and stickers](../discord-volume-3/vitruveo/README.md)**
+
 [Front page](../README.md) · [All brands](../PROMOTIONAL-GALLERY.md) · [Editing guide](../GET-STARTED.md)
 
 PNG = save/upload picture · SVG = edit design · Word = edit document · PDF = print/preview. All new community designs await review.
