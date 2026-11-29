@@ -2,6 +2,8 @@
 
 [Back to the front page](README.md) · [How to download and edit](GET-STARTED.md)
 
+[Discord Neon Static Volume 3](discord-volume-3/README.md)
+
 **Click any picture to enlarge it.** Under each picture: **PNG** = save/upload the image; **SVG** = edit the design and add pictures or text; **Word (DOCX)** = edit stationery; **PDF** = fixed print/preview. On a GitHub file page, use Download raw file. New designs await group review. Rejected decorative additions must be removed before publishing affected designs.
 
 ## Vitruveo
