@@ -1,109 +1,43 @@
-# Unified promotional galleries
+# Browse every promotional design
 
-Editable templates first. All community creations require group review; the additional unsolicited AI decorative artwork is rejected, while other designs remain eligible for review. Click a preview for the full image or SVG/DOCX for editing.
+[Back to the front page](README.md) · [How to download and edit](GET-STARTED.md)
+
+**Click any picture to enlarge it.** Under each picture: **PNG** = save/upload the image; **SVG** = edit the design and add pictures or text; **Word (DOCX)** = edit stationery; **PDF** = fixed print/preview. On a GitHub file page, use Download raw file. New designs await group review. Rejected decorative additions must be removed before publishing affected designs.
 
 ## Vitruveo
 
-### Editable announcements — add your own picture
+[![Vitruveo editable templates](v2/previews/supplemental-vitruveo-contact-sheet.png)](visual/vitruveo.md)
 
-| Headline first | Image first | Side image |
-|---|---|---|
-| [![headline-first](v2/supplemental/vitruveo/Announcements/vitruveo-announcement-headline-first.png)](v2/supplemental/vitruveo/Announcements/vitruveo-announcement-headline-first.png) · [Edit SVG](v2/supplemental/vitruveo/Announcements/vitruveo-announcement-headline-first.svg) | [![image-first](v2/supplemental/vitruveo/Announcements/vitruveo-announcement-image-first.png)](v2/supplemental/vitruveo/Announcements/vitruveo-announcement-image-first.png) · [Edit SVG](v2/supplemental/vitruveo/Announcements/vitruveo-announcement-image-first.svg) | [![side-image](v2/supplemental/vitruveo/Announcements/vitruveo-announcement-side-image.png)](v2/supplemental/vitruveo/Announcements/vitruveo-announcement-side-image.png) · [Edit SVG](v2/supplemental/vitruveo/Announcements/vitruveo-announcement-side-image.svg) |
-
-[All clean social templates](v2/social-templates/03-Vitruveo/) · [Other editable resources](v2/supplemental/vitruveo/)
-
-### Discord — community artwork awaiting review
-
-[![Vitruveo Discord emoji and sticker sheet](brand-system/07-Previews-and-Contact-Sheets/vitruveo-discord-contact-sheet.png)](brand-system/07-Previews-and-Contact-Sheets/vitruveo-discord-contact-sheet.png)
-
-[10 emojis](brand-system/01-Vitruveo/Emojis/) · [4 stickers](brand-system/01-Vitruveo/Stickers/) · [Editable server banner](v2/supplemental/vitruveo/Discord-Server/)
-
-### Other original resources — review individually
-
-[Full original brand gallery](gallery/brand-system-vitruveo.md) · [Original illustrated banners](gallery/neon-03-Vitruveo.md)
+**[See every Vitruveo design, with file types and download links](visual/vitruveo.md)**
 
 ## Vertical Foundation
 
-### Editable announcements — add your own picture
+[![Vertical Foundation editable templates](v2/previews/supplemental-verticalfoundation-contact-sheet.png)](visual/verticalfoundation.md)
 
-| Headline first | Image first | Side image |
-|---|---|---|
-| [![headline-first](v2/supplemental/verticalfoundation/Announcements/verticalfoundation-announcement-headline-first.png)](v2/supplemental/verticalfoundation/Announcements/verticalfoundation-announcement-headline-first.png) · [Edit SVG](v2/supplemental/verticalfoundation/Announcements/verticalfoundation-announcement-headline-first.svg) | [![image-first](v2/supplemental/verticalfoundation/Announcements/verticalfoundation-announcement-image-first.png)](v2/supplemental/verticalfoundation/Announcements/verticalfoundation-announcement-image-first.png) · [Edit SVG](v2/supplemental/verticalfoundation/Announcements/verticalfoundation-announcement-image-first.svg) | [![side-image](v2/supplemental/verticalfoundation/Announcements/verticalfoundation-announcement-side-image.png)](v2/supplemental/verticalfoundation/Announcements/verticalfoundation-announcement-side-image.png) · [Edit SVG](v2/supplemental/verticalfoundation/Announcements/verticalfoundation-announcement-side-image.svg) |
-
-[All clean social templates](v2/social-templates/04-Vertical-Foundation/) · [Other editable resources](v2/supplemental/verticalfoundation/)
-
-### Discord — community artwork awaiting review
-
-[![Vertical Foundation Discord emoji and sticker sheet](brand-system/07-Previews-and-Contact-Sheets/verticalfoundation-discord-contact-sheet.png)](brand-system/07-Previews-and-Contact-Sheets/verticalfoundation-discord-contact-sheet.png)
-
-[10 emojis](brand-system/02-Vertical-Foundation/Emojis/) · [4 stickers](brand-system/02-Vertical-Foundation/Stickers/) · [Editable server banner](v2/supplemental/verticalfoundation/Discord-Server/)
-
-### Other original resources — review individually
-
-[Full original brand gallery](gallery/brand-system-verticalfoundation.md) · [Original illustrated banners](gallery/neon-04-Vertical-Foundation.md)
+**[See every Vertical Foundation design, with file types and download links](visual/verticalfoundation.md)**
 
 ## Pretrend
 
-### Editable announcements — add your own picture
+[![Pretrend editable templates](v2/previews/supplemental-pretrend-contact-sheet.png)](visual/pretrend.md)
 
-| Headline first | Image first | Side image |
-|---|---|---|
-| [![headline-first](v2/supplemental/pretrend/Announcements/pretrend-announcement-headline-first.png)](v2/supplemental/pretrend/Announcements/pretrend-announcement-headline-first.png) · [Edit SVG](v2/supplemental/pretrend/Announcements/pretrend-announcement-headline-first.svg) | [![image-first](v2/supplemental/pretrend/Announcements/pretrend-announcement-image-first.png)](v2/supplemental/pretrend/Announcements/pretrend-announcement-image-first.png) · [Edit SVG](v2/supplemental/pretrend/Announcements/pretrend-announcement-image-first.svg) | [![side-image](v2/supplemental/pretrend/Announcements/pretrend-announcement-side-image.png)](v2/supplemental/pretrend/Announcements/pretrend-announcement-side-image.png) · [Edit SVG](v2/supplemental/pretrend/Announcements/pretrend-announcement-side-image.svg) |
-
-[All clean social templates](v2/social-templates/05-Pretrend/) · [Other editable resources](v2/supplemental/pretrend/)
-
-### Discord — community artwork awaiting review
-
-[![Pretrend Discord emoji and sticker sheet](brand-system/07-Previews-and-Contact-Sheets/pretrend-discord-contact-sheet.png)](brand-system/07-Previews-and-Contact-Sheets/pretrend-discord-contact-sheet.png)
-
-[10 emojis](brand-system/03-Pretrend/Emojis/) · [4 stickers](brand-system/03-Pretrend/Stickers/) · [Editable server banner](v2/supplemental/pretrend/Discord-Server/)
-
-### Other original resources — review individually
-
-[Full original brand gallery](gallery/brand-system-pretrend.md) · [Original illustrated banners](gallery/neon-05-Pretrend.md)
+**[See every Pretrend design, with file types and download links](visual/pretrend.md)**
 
 ## AI Wars
 
-### Editable announcements — add your own picture
+[![AI Wars editable templates](v2/previews/supplemental-aiwars-contact-sheet.png)](visual/aiwars.md)
 
-| Headline first | Image first | Side image |
-|---|---|---|
-| [![headline-first](v2/supplemental/aiwars/Announcements/aiwars-announcement-headline-first.png)](v2/supplemental/aiwars/Announcements/aiwars-announcement-headline-first.png) · [Edit SVG](v2/supplemental/aiwars/Announcements/aiwars-announcement-headline-first.svg) | [![image-first](v2/supplemental/aiwars/Announcements/aiwars-announcement-image-first.png)](v2/supplemental/aiwars/Announcements/aiwars-announcement-image-first.png) · [Edit SVG](v2/supplemental/aiwars/Announcements/aiwars-announcement-image-first.svg) | [![side-image](v2/supplemental/aiwars/Announcements/aiwars-announcement-side-image.png)](v2/supplemental/aiwars/Announcements/aiwars-announcement-side-image.png) · [Edit SVG](v2/supplemental/aiwars/Announcements/aiwars-announcement-side-image.svg) |
-
-[All clean social templates](v2/social-templates/06-AI-Wars/) · [Other editable resources](v2/supplemental/aiwars/)
-
-### Discord — community artwork awaiting review
-
-[![AI Wars Discord emoji and sticker sheet](brand-system/07-Previews-and-Contact-Sheets/aiwars-discord-contact-sheet.png)](brand-system/07-Previews-and-Contact-Sheets/aiwars-discord-contact-sheet.png)
-
-[10 emojis](brand-system/04-AI-Wars/Emojis/) · [4 stickers](brand-system/04-AI-Wars/Stickers/) · [Editable server banner](v2/supplemental/aiwars/Discord-Server/)
-
-### Other original resources — review individually
-
-[Full original brand gallery](gallery/brand-system-aiwars.md) · [Original illustrated banners](gallery/neon-06-AI-Wars.md)
+**[See every AI Wars design, with file types and download links](visual/aiwars.md)**
 
 ## VTRU Scope
 
-### Editable announcements — add your own picture
+[![VTRU Scope editable templates](v2/previews/supplemental-vtruscope-contact-sheet.png)](visual/vtruscope.md)
 
-| Headline first | Image first | Side image |
-|---|---|---|
-| [![headline-first](v2/supplemental/vtruscope/Announcements/vtruscope-announcement-headline-first.png)](v2/supplemental/vtruscope/Announcements/vtruscope-announcement-headline-first.png) · [Edit SVG](v2/supplemental/vtruscope/Announcements/vtruscope-announcement-headline-first.svg) | [![image-first](v2/supplemental/vtruscope/Announcements/vtruscope-announcement-image-first.png)](v2/supplemental/vtruscope/Announcements/vtruscope-announcement-image-first.png) · [Edit SVG](v2/supplemental/vtruscope/Announcements/vtruscope-announcement-image-first.svg) | [![side-image](v2/supplemental/vtruscope/Announcements/vtruscope-announcement-side-image.png)](v2/supplemental/vtruscope/Announcements/vtruscope-announcement-side-image.png) · [Edit SVG](v2/supplemental/vtruscope/Announcements/vtruscope-announcement-side-image.svg) |
-
-[All clean social templates](v2/social-templates/07-VTRU-Scope/) · [Other editable resources](v2/supplemental/vtruscope/)
-
-### Discord — community artwork awaiting review
-
-[![VTRU Scope Discord emoji and sticker sheet](brand-system/07-Previews-and-Contact-Sheets/vtruscope-discord-contact-sheet.png)](brand-system/07-Previews-and-Contact-Sheets/vtruscope-discord-contact-sheet.png)
-
-[10 emojis](brand-system/05-VTRU-Scope/Emojis/) · [4 stickers](brand-system/05-VTRU-Scope/Stickers/) · [Editable server banner](v2/supplemental/vtruscope/Discord-Server/)
-
-### Other original resources — review individually
-
-[Full original brand gallery](gallery/brand-system-vtruscope.md) · [Original illustrated banners](gallery/neon-07-VTRU-Scope.md)
+**[See every VTRU Scope design, with file types and download links](visual/vtruscope.md)**
 
 ## Combined ecosystem
 
-[Four-brand editable templates](v2/gallery/social-01-ecosystem-four-brands.md) · [Five-brand editable templates](v2/gallery/social-02-ecosystem-five-brands.md) · [Original combined resources](gallery/brand-system-ecosystem.md)
+[![Combined ecosystem](v2/previews/social-02-ecosystem-five-brands-contact-sheet.png)](visual/ecosystem.md)
 
-[Complete asset-by-asset inventory](MASTER-INVENTORY.md) · [Original source marks](gallery/source-brand-marks.md)
+[See every combined design](visual/ecosystem.md)
+
+[Original source artwork](gallery/source-brand-marks.md) · [Master inventory](MASTER-INVENTORY.md)

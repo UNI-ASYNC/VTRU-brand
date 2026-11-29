@@ -1,45 +1,75 @@
 # Vitruveo ecosystem — promotional resource library
 
-One public library of community promotional resources and editable templates, built using the five supplied official brand kits. New community designs await group review; they are not represented as officially approved. Both original project revisions remain available.
+**Pick a picture to find the files you need.** Add your own artwork, download an image or browse community designs.
 
-## Start here — editable announcements
+## Make your own announcement
 
-Choose a layout, add your own picture and message, and share the finished image after review. No coding is required.
+<table>
+<tr><td width="33%" align="center" valign="top"><a href="visual/vitruveo.md#announcements--add-your-own-picture"><img src="https://raw.githubusercontent.com/UNI-ASYNC/VTRU-brand/main/v2/supplemental/vitruveo/Announcements/vitruveo-announcement-headline-first.png" width="220" alt="headline-first"></a><br><b>headline first</b><br><a href="https://github.com/UNI-ASYNC/VTRU-brand/blob/main/v2/supplemental/vitruveo/Announcements/vitruveo-announcement-headline-first.svg">SVG — edit and add picture</a><br><a href="https://github.com/UNI-ASYNC/VTRU-brand/blob/main/v2/supplemental/vitruveo/Announcements/vitruveo-announcement-headline-first.png">PNG — preview image</a></td><td width="33%" align="center" valign="top"><a href="visual/vitruveo.md#announcements--add-your-own-picture"><img src="https://raw.githubusercontent.com/UNI-ASYNC/VTRU-brand/main/v2/supplemental/vitruveo/Announcements/vitruveo-announcement-image-first.png" width="220" alt="image-first"></a><br><b>image first</b><br><a href="https://github.com/UNI-ASYNC/VTRU-brand/blob/main/v2/supplemental/vitruveo/Announcements/vitruveo-announcement-image-first.svg">SVG — edit and add picture</a><br><a href="https://github.com/UNI-ASYNC/VTRU-brand/blob/main/v2/supplemental/vitruveo/Announcements/vitruveo-announcement-image-first.png">PNG — preview image</a></td><td width="33%" align="center" valign="top"><a href="visual/vitruveo.md#announcements--add-your-own-picture"><img src="https://raw.githubusercontent.com/UNI-ASYNC/VTRU-brand/main/v2/supplemental/vitruveo/Announcements/vitruveo-announcement-side-image.png" width="220" alt="side-image"></a><br><b>side image</b><br><a href="https://github.com/UNI-ASYNC/VTRU-brand/blob/main/v2/supplemental/vitruveo/Announcements/vitruveo-announcement-side-image.svg">SVG — edit and add picture</a><br><a href="https://github.com/UNI-ASYNC/VTRU-brand/blob/main/v2/supplemental/vitruveo/Announcements/vitruveo-announcement-side-image.png">PNG — preview image</a></td></tr>
+</table>
 
-| Headline first | Image first | Side image |
-| --- | --- | --- |
-| [![Headline first](v2/supplemental/vitruveo/Announcements/vitruveo-announcement-headline-first.png)](v2/supplemental/vitruveo/Announcements/vitruveo-announcement-headline-first.png) | [![Image first](v2/supplemental/vitruveo/Announcements/vitruveo-announcement-image-first.png)](v2/supplemental/vitruveo/Announcements/vitruveo-announcement-image-first.png) | [![Side image](v2/supplemental/vitruveo/Announcements/vitruveo-announcement-side-image.png)](v2/supplemental/vitruveo/Announcements/vitruveo-announcement-side-image.png) |
-| [Editable SVG](v2/supplemental/vitruveo/Announcements/vitruveo-announcement-headline-first.svg) | [Editable SVG](v2/supplemental/vitruveo/Announcements/vitruveo-announcement-image-first.svg) | [Editable SVG](v2/supplemental/vitruveo/Announcements/vitruveo-announcement-side-image.svg) |
+## Browse by brand — click any picture
 
-**[Browse all brands and visual previews](PROMOTIONAL-GALLERY.md)** · **[Beginner's download and editing guide](GET-STARTED.md)** · **[Complete asset inventory](MASTER-INVENTORY.md)**
+### Vitruveo
 
-## Choose your brand
+<table>
+<tr><td width="33%" align="center" valign="top"><a href="visual/vitruveo.md#announcements--add-your-own-picture"><img src="https://raw.githubusercontent.com/UNI-ASYNC/VTRU-brand/main/v2/previews/supplemental-vitruveo-contact-sheet.png" width="220" alt="Vitruveo Editable templates"></a><br><b>Editable templates</b><br>SVG — edit; PNG — save</td><td width="33%" align="center" valign="top"><a href="visual/vitruveo.md#discord-emojis--uploadable-reactions"><img src="https://raw.githubusercontent.com/UNI-ASYNC/VTRU-brand/main/brand-system/07-Previews-and-Contact-Sheets/vitruveo-discord-contact-sheet.png" width="220" alt="Vitruveo Discord emojis and stickers"></a><br><b>Discord emojis and stickers</b><br>PNG — upload after review</td><td width="33%" align="center" valign="top"><a href="visual/vitruveo.md#social-banners-and-covers"><img src="https://raw.githubusercontent.com/UNI-ASYNC/VTRU-brand/main/v2/previews/social-03-vitruveo-contact-sheet.png" width="220" alt="Vitruveo Social banners"></a><br><b>Social banners</b><br>SVG — edit; PNG — save</td></tr>
+</table>
 
-| Brand | Promotional resources | Discord emojis and stickers |
-| --- | --- | --- |
-| Vitruveo | [Open brand gallery](PROMOTIONAL-GALLERY.md#vitruveo) | [Preview all 14](brand-system/07-Previews-and-Contact-Sheets/vitruveo-discord-contact-sheet.png) · [Emojis](brand-system/01-Vitruveo/Emojis/) · [Stickers](brand-system/01-Vitruveo/Stickers/) |
-| Vertical Foundation | [Open brand gallery](PROMOTIONAL-GALLERY.md#vertical-foundation) | [Preview all 14](brand-system/07-Previews-and-Contact-Sheets/verticalfoundation-discord-contact-sheet.png) · [Emojis](brand-system/02-Vertical-Foundation/Emojis/) · [Stickers](brand-system/02-Vertical-Foundation/Stickers/) |
-| Pretrend | [Open brand gallery](PROMOTIONAL-GALLERY.md#pretrend) | [Preview all 14](brand-system/07-Previews-and-Contact-Sheets/pretrend-discord-contact-sheet.png) · [Emojis](brand-system/03-Pretrend/Emojis/) · [Stickers](brand-system/03-Pretrend/Stickers/) |
-| AI Wars | [Open brand gallery](PROMOTIONAL-GALLERY.md#ai-wars) | [Preview all 14](brand-system/07-Previews-and-Contact-Sheets/aiwars-discord-contact-sheet.png) · [Emojis](brand-system/04-AI-Wars/Emojis/) · [Stickers](brand-system/04-AI-Wars/Stickers/) |
-| VTRU Scope | [Open brand gallery](PROMOTIONAL-GALLERY.md#vtru-scope) | [Preview all 14](brand-system/07-Previews-and-Contact-Sheets/vtruscope-discord-contact-sheet.png) · [Emojis](brand-system/05-VTRU-Scope/Emojis/) · [Stickers](brand-system/05-VTRU-Scope/Stickers/) |
-| Combined ecosystem | [Four- and five-brand layouts](PROMOTIONAL-GALLERY.md#combined-ecosystem) | — |
+[See ALL Vitruveo artwork, stationery, avatars and editable files](visual/vitruveo.md)
 
-## What can I use?
+### Vertical Foundation
 
-- **Official source artwork:** [original supplied brand kits](source-brand-kits/) and [logo gallery](gallery/source-brand-marks.md). These are the identity sources; rights remain with their owners.
-- **Editable templates:** clean announcements, banners, profile images, document headers and stationery. Add your own approved picture and copy. Group approval is still required before publication.
-- **Community artwork awaiting review:** all 50 emojis, 20 stickers and other intentionally created resources. These are not rejected just because they originated in V1.
-- **Rejected decorative additions:** unsolicited AI-generated network boxes, orbital motifs and similar filler are not approved for promotional use. Original layouts containing these additions remain available for inspection and repair, not as recommended publishing assets. Do not infer rejection of every V1 asset.
+<table>
+<tr><td width="33%" align="center" valign="top"><a href="visual/verticalfoundation.md#announcements--add-your-own-picture"><img src="https://raw.githubusercontent.com/UNI-ASYNC/VTRU-brand/main/v2/previews/supplemental-verticalfoundation-contact-sheet.png" width="220" alt="Vertical Foundation Editable templates"></a><br><b>Editable templates</b><br>SVG — edit; PNG — save</td><td width="33%" align="center" valign="top"><a href="visual/verticalfoundation.md#discord-emojis--uploadable-reactions"><img src="https://raw.githubusercontent.com/UNI-ASYNC/VTRU-brand/main/brand-system/07-Previews-and-Contact-Sheets/verticalfoundation-discord-contact-sheet.png" width="220" alt="Vertical Foundation Discord emojis and stickers"></a><br><b>Discord emojis and stickers</b><br>PNG — upload after review</td><td width="33%" align="center" valign="top"><a href="visual/verticalfoundation.md#social-banners-and-covers"><img src="https://raw.githubusercontent.com/UNI-ASYNC/VTRU-brand/main/v2/previews/social-04-vertical-foundation-contact-sheet.png" width="220" alt="Vertical Foundation Social banners"></a><br><b>Social banners</b><br>SVG — edit; PNG — save</td></tr>
+</table>
 
-## Find, download and edit
+[See ALL Vertical Foundation artwork, stationery, avatars and editable files](visual/verticalfoundation.md)
 
-1. Open your brand gallery and click a picture to see it full size.
-2. For an editable design, follow its SVG link (or DOCX for stationery), then use GitHub's download raw file control. For a finished image, select its PNG.
-3. Open SVGs in a vector editor such as Inkscape. Add your own image to the reserved artwork group where provided, replace bracketed text and export a PNG. Check the preview before publication.
-4. To download existing packs, use [V2 clean template ZIPs](downloads/v2/README.md) or [V1 original resource ZIPs](downloads/README.md). V1 packs include decorative artwork that requires review; they are not curated approval packs.
+### Pretrend
 
-## Reference and review
+<table>
+<tr><td width="33%" align="center" valign="top"><a href="visual/pretrend.md#announcements--add-your-own-picture"><img src="https://raw.githubusercontent.com/UNI-ASYNC/VTRU-brand/main/v2/previews/supplemental-pretrend-contact-sheet.png" width="220" alt="Pretrend Editable templates"></a><br><b>Editable templates</b><br>SVG — edit; PNG — save</td><td width="33%" align="center" valign="top"><a href="visual/pretrend.md#discord-emojis--uploadable-reactions"><img src="https://raw.githubusercontent.com/UNI-ASYNC/VTRU-brand/main/brand-system/07-Previews-and-Contact-Sheets/pretrend-discord-contact-sheet.png" width="220" alt="Pretrend Discord emojis and stickers"></a><br><b>Discord emojis and stickers</b><br>PNG — upload after review</td><td width="33%" align="center" valign="top"><a href="visual/pretrend.md#social-banners-and-covers"><img src="https://raw.githubusercontent.com/UNI-ASYNC/VTRU-brand/main/v2/previews/social-05-pretrend-contact-sheet.png" width="220" alt="Pretrend Social banners"></a><br><b>Social banners</b><br>SVG — edit; PNG — save</td></tr>
+</table>
 
-[Master inventory](MASTER-INVENTORY.md) · [Developer handoff](DEVELOPER-HANDOFF.md) · [Versions and provenance](VERSIONS.md) · [Original V1 galleries](GALLERY.md) · [V2 galleries](v2/GALLERY.md) · [Historical research](reports/RESEARCH-REPORT.md).
+[See ALL Pretrend artwork, stationery, avatars and editable files](visual/pretrend.md)
 
-No original artwork has been removed. This library is a navigation and review layer, not a new brand identity or an assertion of formal approval. Original marks and font licenses remain subject to their owners' rights.
+### AI Wars
+
+<table>
+<tr><td width="33%" align="center" valign="top"><a href="visual/aiwars.md#announcements--add-your-own-picture"><img src="https://raw.githubusercontent.com/UNI-ASYNC/VTRU-brand/main/v2/previews/supplemental-aiwars-contact-sheet.png" width="220" alt="AI Wars Editable templates"></a><br><b>Editable templates</b><br>SVG — edit; PNG — save</td><td width="33%" align="center" valign="top"><a href="visual/aiwars.md#discord-emojis--uploadable-reactions"><img src="https://raw.githubusercontent.com/UNI-ASYNC/VTRU-brand/main/brand-system/07-Previews-and-Contact-Sheets/aiwars-discord-contact-sheet.png" width="220" alt="AI Wars Discord emojis and stickers"></a><br><b>Discord emojis and stickers</b><br>PNG — upload after review</td><td width="33%" align="center" valign="top"><a href="visual/aiwars.md#social-banners-and-covers"><img src="https://raw.githubusercontent.com/UNI-ASYNC/VTRU-brand/main/v2/previews/social-06-ai-wars-contact-sheet.png" width="220" alt="AI Wars Social banners"></a><br><b>Social banners</b><br>SVG — edit; PNG — save</td></tr>
+</table>
+
+[See ALL AI Wars artwork, stationery, avatars and editable files](visual/aiwars.md)
+
+### VTRU Scope
+
+<table>
+<tr><td width="33%" align="center" valign="top"><a href="visual/vtruscope.md#announcements--add-your-own-picture"><img src="https://raw.githubusercontent.com/UNI-ASYNC/VTRU-brand/main/v2/previews/supplemental-vtruscope-contact-sheet.png" width="220" alt="VTRU Scope Editable templates"></a><br><b>Editable templates</b><br>SVG — edit; PNG — save</td><td width="33%" align="center" valign="top"><a href="visual/vtruscope.md#discord-emojis--uploadable-reactions"><img src="https://raw.githubusercontent.com/UNI-ASYNC/VTRU-brand/main/brand-system/07-Previews-and-Contact-Sheets/vtruscope-discord-contact-sheet.png" width="220" alt="VTRU Scope Discord emojis and stickers"></a><br><b>Discord emojis and stickers</b><br>PNG — upload after review</td><td width="33%" align="center" valign="top"><a href="visual/vtruscope.md#social-banners-and-covers"><img src="https://raw.githubusercontent.com/UNI-ASYNC/VTRU-brand/main/v2/previews/social-07-vtru-scope-contact-sheet.png" width="220" alt="VTRU Scope Social banners"></a><br><b>Social banners</b><br>SVG — edit; PNG — save</td></tr>
+</table>
+
+[See ALL VTRU Scope artwork, stationery, avatars and editable files](visual/vtruscope.md)
+
+## Combined ecosystem and original branding
+
+<table>
+<tr><td width="33%" align="center" valign="top"><a href="visual/ecosystem.md"><img src="https://raw.githubusercontent.com/UNI-ASYNC/VTRU-brand/main/v2/previews/social-01-ecosystem-four-brands-contact-sheet.png" width="220" alt="Four-brand templates"></a><br><b>Four-brand templates</b><br>PNG / SVG — browse files</td><td width="33%" align="center" valign="top"><a href="visual/ecosystem.md"><img src="https://raw.githubusercontent.com/UNI-ASYNC/VTRU-brand/main/v2/previews/social-02-ecosystem-five-brands-contact-sheet.png" width="220" alt="Five-brand templates"></a><br><b>Five-brand templates</b><br>PNG / SVG — browse files</td><td width="33%" align="center" valign="top"><a href="gallery/source-brand-marks.md"><img src="https://raw.githubusercontent.com/UNI-ASYNC/VTRU-brand/main/source-brand-kits/unpacked/vitruveo/vitruveo-logomark.png" width="220" alt="Original logo artwork"></a><br><b>Original logo artwork</b><br>PNG / SVG — browse files</td></tr>
+</table>
+
+## Which file do I need?
+
+| File | What to do with it |
+|---|---|
+| **PNG** | Save the picture and upload it to Discord or social media. Not the editable master. |
+| **SVG** | Open in a graphics editor such as Inkscape to change text or add your own picture. Export to PNG when finished. |
+| **DOCX (Word)** | Open in Word or a compatible editor to personalize stationery. |
+| **PDF** | View or print the fixed layout. |
+| **ZIP** | Download a bundle, then extract it before editing. |
+
+[Simple download and editing instructions](GET-STARTED.md)
+
+## Review status
+
+Original brand marks are supplied source artwork. New templates, emojis and stickers await group review, not blanket rejection. Unrequested AI network boxes, orbital illustrations and similar filler are rejected additions; affected originals are preserved for repair/reference, not recommended for publishing. No new design is represented as officially approved.
+
+[All visual galleries](PROMOTIONAL-GALLERY.md) · [Master inventory](MASTER-INVENTORY.md) · [Original source kits](source-brand-kits/) · [Download packs](downloads/v2/README.md) · [Original packs](downloads/README.md) · [Developer handoff](DEVELOPER-HANDOFF.md) · [Versions](VERSIONS.md)
