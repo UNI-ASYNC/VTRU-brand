@@ -20,6 +20,14 @@ The templates, emojis and stickers are community-created resources for review, n
 
 [Simple step-by-step download and editing instructions](GET-STARTED.md)
 
+## New — Discord Neon Motion, Volume 2
+
+Separate bonus collections, with animated GIF emojis and larger static PNG stickers. Original Discord sets remain available. Community artwork awaits review; exact website color values and generated mark accuracy have not been independently verified.
+
+<table><tr><td align="center"><a href="discord-volume-2/pretrend/README.md"><img src="discord-volume-2/pretrend/animated-emojis/pretrend_crash.gif" width="150" alt="Pretrend motion emoji"></a><br><b>Pretrend — Volume 2</b><br><a href="discord-volume-2/pretrend/README.md">5 animated emojis · 5 large stickers</a></td><td align="center"><a href="discord-volume-2/aiwars/README.md"><img src="discord-volume-2/aiwars/animated-emojis/aiwars_battle.gif" width="150" alt="AI Wars motion emoji"></a><br><b>AI Wars — Volume 2</b><br><a href="discord-volume-2/aiwars/README.md">5 animated emojis · 5 large stickers</a></td></tr></table>
+
+[Download both packs (ZIP)](downloads/discord-neon-motion-volume-2.zip)
+
 ## Make your own announcement
 
 **Intended use:** Choose a layout, download its SVG master, add your own approved photo or artwork in the open space, replace the sample text, then export a finished PNG for posting. The PNG shown here is a preview, not a completed announcement.

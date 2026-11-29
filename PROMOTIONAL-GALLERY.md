@@ -18,11 +18,15 @@
 
 ## Pretrend
 
+[Neon Motion Volume 2 — animated emojis and larger stickers](discord-volume-2/pretrend/README.md)
+
 [![Pretrend editable templates](v2/previews/supplemental-pretrend-contact-sheet.png)](visual/pretrend.md)
 
 **[See every Pretrend design, with file types and download links](visual/pretrend.md)**
 
 ## AI Wars
+
+[Neon Motion Volume 2 — animated emojis and larger stickers](discord-volume-2/aiwars/README.md)
 
 [![AI Wars editable templates](v2/previews/supplemental-aiwars-contact-sheet.png)](visual/aiwars.md)
 
