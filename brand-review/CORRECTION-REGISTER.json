@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "description": "Baseline known issues; per-set and per-item decisions are exported from the gallery.",
+  "knownIssues": [
+    {
+      "status": "withdrawn",
+      "paths": [
+        "archive/superseded-discord/discord-volume-2",
+        "archive/superseded-discord/discord-volume-3"
+      ],
+      "evidence": "archive/superseded-discord/README.md",
+      "note": "Unverified or inaccurate colors; possible invented marks."
+    },
+    {
+      "status": "rejected decorative additions",
+      "evidence": "README.md",
+      "note": "Unsolicited AI network boxes, orbital illustrations and similar filler; exact affected assets require review."
+    }
+  ],
+  "decisions": []
+}

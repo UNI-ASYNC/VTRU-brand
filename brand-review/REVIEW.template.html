@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VTRU brand review</title>
+<link rel="icon" href="data:,">
+<style>
+:root{color-scheme:dark;font:16px system-ui,sans-serif;background:#10141c;color:#edf0f5}body{max-width:1600px;margin:auto;padding:20px}h1,h2,h3{margin:.5em 0}header,.panel,.set,.item{background:#1b2230;border:1px solid #394355;border-radius:10px;padding:16px;margin:12px 0}p{line-height:1.5}a{color:#8ed8ff;overflow-wrap:anywhere}button,select,input,textarea{font:inherit;border:1px solid #69768a;border-radius:6px;padding:8px;background:#111822;color:white}button{cursor:pointer}button:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #facc15}button.approve{background:#12683b;font-size:1.3rem}button.reject{background:#a51d2d;font-size:1.6rem;font-weight:bold}button[aria-pressed=true]{outline:3px solid #fff}.bar{display:flex;gap:12px;flex-wrap:wrap;align-items:end}.bar label{display:grid;gap:4px}.palette{display:flex;gap:14px;flex-wrap:wrap}.brand{min-width:180px;flex:1;background:#e4e6eb;color:#111;padding:10px;border-radius:6px}.brand img{width:160px;height:70px;object-fit:contain;display:block}.swatch{display:inline-block;width:18px;height:18px;border:1px solid #777;vertical-align:middle}.badge{display:inline-block;padding:3px 7px;border-radius:4px;background:#424e60}.withdrawn{background:#862331}.summary{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.set details>summary{cursor:pointer}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}.item{margin:0;min-width:0}.art{background:repeating-conic-gradient(#ddd 0% 25%,#aaa 0% 50%) 0 0/20px 20px;display:grid;place-items:center;min-height:180px}.art img{width:100%;height:220px;object-fit:contain}.item p,.item li{font-size:.85rem;overflow-wrap:anywhere}.item ul{padding-left:18px}.controls{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin:8px 0}.comment{display:block;width:100%;box-sizing:border-box;min-height:70px;margin-top:8px}.hidden{display:none}.error{background:#7d1b28;padding:10px}.muted{color:#c3cbda}.small{font-size:.85rem}
+.marks{display:flex;gap:4px;margin:8px 0}.mark-bg{flex:1;min-width:0;padding:4px}.mark-bg.light{background:#fff}.mark-bg.dark{background:#111}.mark-bg img{width:100%;height:70px;object-fit:contain}.source-files{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}.source-file{background:#27303e;color:#fff;padding:10px;border-radius:6px;min-width:0}.brand a{color:#004879}.source-file a{color:#8ed8ff}.set-preview{display:flex;overflow-x:auto;gap:6px;padding:10px 0}.set-preview img{width:110px;height:90px;object-fit:contain;flex:0 0 110px;background:repeating-conic-gradient(#ddd 0% 25%,#aaa 0% 50%) 0 0/16px 16px}.source-details{margin-top:12px}.source-details summary{cursor:pointer}
+</style>
+</head>
+<body>
+<header>
+<h1>VTRU brand review</h1>
+<p>Working review, not publication approval. Every design begins unreviewed. Archived Discord volumes are withdrawn, not approved. Review the complete set and its individual exports before deciding.</p>
+<p>Set decisions apply to the whole collection; individual decisions override them. Applying a set decision clears existing individual overrides after confirmation. A mixed set contains different effective decisions.</p>
+<div id="storage-error" class="error hidden" role="alert"></div>
+<div id="file-warning" class="error hidden" role="alert">This page was opened directly from disk. Browsers can block artwork from other folders. Run START-REVIEW.cmd instead. If you have decisions saved on this file page, export them here and import them in the server gallery; browser origins keep separate storage.</div>
+<div class="bar">
+<label>Version <select id="version-filter"><option value="all">All versions</option><option value="v1">V1</option><option value="v2">V2</option><option value="v3">V3 — withdrawn Discord archive</option><option value="v4">V4 — unreviewed drafts</option></select></label>
+<label>Collection status <select id="status-filter"><option value="all">All</option><option value="unreviewed">Unreviewed</option><option value="approved">Approved</option><option value="rejected">Rejected</option><option value="mixed">Mixed</option></select></label>
+<label>Brand <select id="brand-filter"><option value="all">All brands</option></select></label>
+<button id="export" type="button">Export decisions JSON</button>
+<label>Import decisions JSON <input id="import" type="file" accept=".json,application/json"></label>
+</div>
+<p class="small muted">Decisions are stored only in this browser on this site's origin; they are not shared or published. The public website and the local launcher have separate storage. Export a JSON backup from one and import it into the other to transfer decisions. Export backups regularly. The baseline JSON registers do not update automatically.</p>
+</header>
+<section class="panel"><h2>Original source marks and source-derived colors — reference only</h2><p class="small">Protected source files are shown on light and dark backgrounds, separate from the artwork awaiting approval. Representative colors are not exhaustive brand standards. Original lettering is embedded in the supplied artwork; no official standalone font was found.</p><div id="brands" class="palette"></div><details class="source-details"><summary>View all original PNG and SVG variants</summary><div id="source-files" class="source-files"></div></details></section>
+<section class="panel"><h2>Collections for review</h2><p id="count"></p><p class="small">Each strip shows the whole set; scroll horizontally to see every design. Expand a collection for individual controls and variants. File paths and package copies are attached to exported decisions. SVG/PNG previews do not certify PDF or DOCX rendering.</p><div id="sets"></div></section>
+<section class="panel"><h2>Preview limitations</h2><p>DOCX files and ZIP members without a byte-identical loose counterpart cannot be previewed directly here. PDF files are linked for browser viewing; some browsers may not display them. Fonts and nonvisual files are inventoried but not previewed. Unmatched package artwork: <span id="unmatched"></span>.</p><div id="unmatched-list"></div></section>
+<script>
+/* INVENTORY_DATA */
+(() => {
+  'use strict';
+  const key = 'vtru-brand-review-v1';
+  const $ = id => document.getElementById(id);
+  const esc = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const url = p => '../' + p.split('/').map(encodeURIComponent).join('/');
+  const link = p => `<a href="${url(p)}" target="_blank" rel="noopener">${esc(p)}</a>`;
+  const empty = () => ({ sets: {}, items: {} });
+  let state = empty();
+  function fail(message) { const el = $('storage-error'); el.textContent = message; el.classList.remove('hidden'); }
+  try { const saved = localStorage.getItem(key); if (saved) state = JSON.parse(saved); }
+  catch (error) { fail('Could not read local review storage. Export a backup; changes may not persist: ' + error.message); }
+  if (!state || typeof state.sets !== 'object' || !state.sets || typeof state.items !== 'object' || !state.items) { state = empty(); fail('Saved review data is invalid. No saved decisions were loaded.'); }
+  function save() { try { localStorage.setItem(key, JSON.stringify(state)); } catch (error) { fail('Could not save review progress. Export decisions now: ' + error.message); } }
+  const setMap = new Map(inventory.sets.map(s => [s.id, s]));
+  const itemMap = new Map(inventory.sets.flatMap(s => s.items.map(i => [i.id, { set: s, item: i }])));
+  const setDecision = s => state.sets[s.id] || { status: 'unreviewed', comment: '' };
+  const itemDecision = (s, i) => state.items[i.id] || setDecision(s);
+  function setStatus(s) {
+    const statuses = new Set(s.items.map(i => itemDecision(s, i).status));
+    return statuses.size === 1 ? [...statuses][0] : 'mixed';
+  }
+  function controls(kind, id, decision, inherited = false) {
+    return `<div class="controls" data-kind="${kind}" data-id="${esc(id)}"><button class="approve" type="button" data-status="approved" aria-label="Approve ${kind}" aria-pressed="${decision.status === 'approved'}">✓</button><button class="reject" type="button" data-status="rejected" aria-label="Flag ${kind} for rebuilding" aria-pressed="${decision.status === 'rejected'}">✕</button><button type="button" data-status="unreviewed">${kind === 'item' ? 'Clear override' : 'Reset'}</button><span class="badge">${esc(decision.status)}${inherited ? ' (set)' : ''}</span></div>${decision.status === 'rejected' && !inherited ? `<label>Rebuild comment<textarea class="comment" data-kind="${kind}" data-id="${esc(id)}" placeholder="Describe the issue or repair">${esc(decision.comment || '')}</textarea></label>` : ''}`;
+  }
+  if (location.protocol === 'file:') $('file-warning').classList.remove('hidden');
+  function contrastImages(p, label) {
+    return `<div class="marks"><div class="mark-bg light"><img loading="lazy" src="${url(p)}" alt="${esc(label)} on light background"></div><div class="mark-bg dark"><img loading="lazy" src="${url(p)}" alt="${esc(label)} on dark background"></div></div>`;
+  }
+  $('brands').innerHTML = inventory.brands.map(b => `<div class="brand"><strong>${esc(b.name)}</strong>${contrastImages(`source-brand-kits/unpacked/${b.id}/${b.id}-logomark.png`, b.name + ' original mark')}<div>${b.colors.map(c => `<span class="swatch" style="background:${esc(c)}"></span> <code>${esc(c)}</code>`).join(' ')}</div><a href="${url(b.zip.path)}">${esc(b.zip.path)}</a></div>`).join('');
+  document.querySelector('.source-details').addEventListener('toggle', e => {
+    if (!e.target.open || $('source-files').children.length) return;
+    $('source-files').innerHTML = inventory.brands.flatMap(b => b.files.map(f => `<article class="source-file"><strong>${esc(b.name)}</strong>${contrastImages(f.path, f.path)}${link(f.path)}</article>`)).join('');
+  });
+  const reviewSets = inventory.sets.filter(s => s.version !== 'Original source kits');
+  function versionOf(s) {
+    if (s.base.startsWith('v4/')) return 'v4';
+    if (s.version.startsWith('Withdrawn Discord volume-3')) return 'v3';
+    if (s.base.startsWith('v2/') || s.version.startsWith('Withdrawn Discord volume-2')) return 'v2';
+    if (s.base.startsWith('brand-system/') || s.base.startsWith('social-banners/')) return 'v1';
+    return '';
+  }
+  const requestedVersion = new URLSearchParams(location.search).get('version');
+  if (['v1', 'v2', 'v3', 'v4'].includes(requestedVersion)) $('version-filter').value = requestedVersion;
+  const brands = [...new Set(reviewSets.map(s => s.brand))].sort();
+  $('brand-filter').insertAdjacentHTML('beforeend', brands.map(b => `<option value="${esc(b)}">${esc(b)}</option>`).join(''));
+  $('unmatched').textContent = inventory.unmatchedVisualArchiveMembers.length;
+  $('unmatched-list').innerHTML = inventory.unmatchedVisualArchiveMembers.length ? `<details><summary>List unmatched archive artwork</summary><ul>${inventory.unmatchedVisualArchiveMembers.map(m => `<li>${esc(m.archive)} :: ${esc(m.member)}</li>`).join('')}</ul></details>` : '';
+  function itemHTML(s, i) {
+    const d = itemDecision(s, i);
+    const images = i.files.filter(f => f.type === 'gif' || f.path === i.preview);
+    return `<article class="item"><h3>${esc(i.name)}</h3>${images.length ? images.map(f => `<div class="art"><img loading="lazy" src="${url(f.path)}" alt="${esc(i.name)} — ${esc(f.type)}" onerror="this.parentElement.textContent='Preview failed; open the file link below.'"></div>`).join('') : '<p>No browser image preview; see file links.</p>'}${controls('item', i.id, d, !state.items[i.id] && !!state.sets[s.id])}<ul>${i.files.map(f => `<li>${link(f.path)} (${esc(f.type)})</li>`).join('')}</ul>${i.archiveCopies.length ? `<details><summary>${i.archiveCopies.length} byte-identical ZIP copies</summary><ul>${i.archiveCopies.map(p => `<li>${esc(p)}</li>`).join('')}</ul></details>` : ''}</article>`;
+  }
+  function collectionHTML(s, open) {
+    const d = setDecision(s);
+    const previews = s.items.filter(i => i.preview).map(i => `<img loading="lazy" src="${url(i.preview)}" alt="${esc(i.name)}" title="${esc(i.name)}" onerror="this.alt='Preview failed: '+this.alt">`).join('');
+    return `<article class="set" data-set="${esc(s.id)}"><div class="summary"><strong>${esc(s.brand)} — ${esc(s.collection)}</strong><span class="badge">${esc(s.version)}</span>${s.withdrawn ? '<span class="badge withdrawn">WITHDRAWN</span>' : ''}${s.supporting ? '<span class="badge">Supporting preview / artwork</span>' : ''}<span class="badge">${esc(setStatus(s))}</span><span>${s.items.length} designs · ${s.items.reduce((n, i) => n + i.files.length, 0)} files</span></div><div class="set-preview" aria-label="Complete collection previews">${previews || '<span>No image preview; expand for file links.</span>'}</div>${controls('set', s.id, d)}<details ${open ? 'open' : ''}><summary>View individual artwork and controls</summary><div class="grid">${open ? s.items.map(i => itemHTML(s, i)).join('') : ''}</div></details></article>`;
+  }
+  function render() {
+    const status = $('status-filter').value, brand = $('brand-filter').value, version = $('version-filter').value;
+    const open = new Set([...document.querySelectorAll('.set details[open]')].map(e => e.closest('.set').dataset.set));
+    const visible = reviewSets.filter(s => (version === 'all' || versionOf(s) === version) && (status === 'all' || setStatus(s) === status) && (brand === 'all' || s.brand === brand));
+    $('count').textContent = `${visible.length} of ${reviewSets.length} review collections shown.`;
+    $('sets').innerHTML = visible.map(s => collectionHTML(s, open.has(s.id))).join('');
+  }
+  $('sets').addEventListener('toggle', e => {
+    if (e.target.tagName !== 'DETAILS' || !e.target.open || !e.target.parentElement.classList.contains('set')) return;
+    const grid = e.target.querySelector('.grid');
+    if (grid && !grid.children.length) { const s = setMap.get(e.target.parentElement.dataset.set); grid.innerHTML = s.items.map(i => itemHTML(s, i)).join(''); }
+  }, true);
+  $('sets').addEventListener('click', e => {
+    const button = e.target.closest('button[data-status]');
+    if (!button) return;
+    const box = button.closest('[data-kind]'), id = box.dataset.id, status = button.dataset.status;
+    if (box.dataset.kind === 'set') {
+      const s = setMap.get(id);
+      if (s.items.some(i => state.items[i.id]) && !confirm('This set decision clears all individual overrides in this set. Continue?')) return;
+      for (const i of s.items) delete state.items[i.id];
+      if (status === 'unreviewed') delete state.sets[id];
+      else state.sets[id] = { status, comment: status === 'rejected' ? (state.sets[id]?.comment || '') : '' };
+    } else {
+      if (status === 'unreviewed') delete state.items[id];
+      else state.items[id] = { status, comment: status === 'rejected' ? (state.items[id]?.comment || '') : '' };
+    }
+    const changedSet = box.dataset.kind === 'set' ? setMap.get(id) : itemMap.get(id).set;
+    if ($('status-filter').value !== 'all' && $('status-filter').value !== setStatus(changedSet)) $('status-filter').value = 'all';
+    save(); render();
+  });
+  $('sets').addEventListener('input', e => {
+    if (!e.target.matches('textarea.comment')) return;
+    const group = e.target.dataset.kind === 'set' ? state.sets : state.items;
+    if (group[e.target.dataset.id]) { group[e.target.dataset.id].comment = e.target.value; save(); }
+  });
+  $('status-filter').addEventListener('change', render);
+  $('brand-filter').addEventListener('change', render);
+  $('version-filter').addEventListener('change', render);
+  function paths(s, i) {
+    const items = i ? [i] : s.items;
+    return [...new Set(items.flatMap(item => [...item.files.map(f => f.path), ...item.archiveCopies]))].sort();
+  }
+  function record(id, value, s, i) { return { id, status: value.status, comment: value.comment, brand: s.brand, version: s.version, collection: s.collection, paths: paths(s, i) }; }
+  $('export').addEventListener('click', () => {
+    const payload = { schema: 1, exportedAt: new Date().toISOString(), sets: Object.entries(state.sets).map(([id, d]) => record(id, d, setMap.get(id))), items: Object.entries(state.items).map(([id, d]) => { const x = itemMap.get(id); return record(id, d, x.set, x.item); }) };
+    const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' })); a.download = 'vtru-brand-review-decisions.json'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  });
+  $('import').addEventListener('change', async e => {
+    try {
+      const file = e.target.files[0]; if (!file) return;
+      const data = JSON.parse(await file.text());
+      if (data.schema !== 1 || !Array.isArray(data.sets) || !Array.isArray(data.items)) throw new Error('Unsupported review file.');
+      const next = empty();
+      for (const [kind, records] of [['sets', data.sets], ['items', data.items]]) for (const r of records) {
+        const x = kind === 'sets' ? { set: setMap.get(r.id) } : itemMap.get(r.id);
+        if (!x || !x.set || !['approved', 'rejected'].includes(r.status) || typeof r.comment !== 'string' || !Array.isArray(r.paths) || JSON.stringify([...r.paths].sort()) !== JSON.stringify(paths(x.set, x.item)) || Object.hasOwn(next[kind], r.id)) throw new Error(`Unknown, duplicate, or changed decision: ${r.id}`);
+        next[kind][r.id] = { status: r.status, comment: r.comment };
+      }
+      if (!confirm('Replace current local review decisions with the imported file?')) return;
+      state = next; save(); render();
+    } catch (error) { alert('Import failed; existing decisions were not replaced: ' + error.message); }
+    finally { e.target.value = ''; }
+  });
+  render();
+})();
+</script>
+</body>
+</html>

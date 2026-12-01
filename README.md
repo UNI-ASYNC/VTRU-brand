@@ -2,6 +2,12 @@
 
 **Pick a picture to find the files you need.** Add your own artwork, download an image or browse community designs.
 
+## Choose a version
+
+[Open the interactive version gallery](https://uni-async.github.io/VTRU-brand/) · [V1](https://uni-async.github.io/VTRU-brand/brand-review/REVIEW.html?version=v1) · [V2](https://uni-async.github.io/VTRU-brand/brand-review/REVIEW.html?version=v2) · [V3 — withdrawn Discord archive](https://uni-async.github.io/VTRU-brand/brand-review/REVIEW.html?version=v3) · [V4 — unreviewed drafts](https://uni-async.github.io/VTRU-brand/brand-review/REVIEW.html?version=v4)
+
+V3 is the historical Discord volume 3, not a complete brand-system version. V4 artwork is unreviewed. Gallery decisions remain in each browser and are not published or shared.
+
 ## Always use official branding
 
 This library is here to help everyone promote Vitruveo and its ecosystem with a consistent, recognizable identity. **Always start with the official brand marks** provided in the [original brand kits](source-brand-kits/) for Vitruveo, Vertical Foundation, Pretrend, AI Wars and VTRU Scope. Keep the supplied logo, lettering, colors and proportions intact. Add your own approved imagery and message around the brand — never redraw, stretch, recolor or replace the official mark with AI-generated artwork.

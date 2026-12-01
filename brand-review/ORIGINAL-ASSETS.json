@@ -1,0 +1,1092 @@
+{
+  "schema": 1,
+  "brands": [
+    {
+      "id": "vitruveo",
+      "name": "Vitruveo",
+      "colors": [
+        "#FF00FF",
+        "#00FFFF",
+        "#000000"
+      ],
+      "zip": {
+        "path": "source-brand-kits/vitruveo-brandkit.zip",
+        "bytes": 478561,
+        "sha256": "f18265db93b8e2691f00feaa884b203c40b6e08ca8ffe25ea96e41a3ebe5ab72"
+      },
+      "files": [
+        {
+          "path": "source-brand-kits/unpacked/vitruveo/vitruveo-logo-bw.png",
+          "bytes": 67833,
+          "sha256": "328cb7de7007cce588eb7a71f01318b166d344097375260971ab244004f0db8b"
+        },
+        {
+          "path": "source-brand-kits/unpacked/vitruveo/vitruveo-logo-bw.svg",
+          "bytes": 5535,
+          "sha256": "b0c510c777b513e794b0f1b541522f00603e34f90e155757a1b46ae796d4c3aa"
+        },
+        {
+          "path": "source-brand-kits/unpacked/vitruveo/vitruveo-logo-dark.png",
+          "bytes": 80301,
+          "sha256": "f24e98c9845bd44393a7bc5db1ca0f6240f62c0d5b24166431a985eb40fcb9a0"
+        },
+        {
+          "path": "source-brand-kits/unpacked/vitruveo/vitruveo-logo-dark.svg",
+          "bytes": 5535,
+          "sha256": "cba4a78fc9c1e6801a7f644f9c0fb080837f98744b164ddc292493052dee0983"
+        },
+        {
+          "path": "source-brand-kits/unpacked/vitruveo/vitruveo-logo-white.png",
+          "bytes": 51293,
+          "sha256": "013e11ac82f4ee0414a71ba4a4830a5b47c96dfdda96737f2889af9c606cd20e"
+        },
+        {
+          "path": "source-brand-kits/unpacked/vitruveo/vitruveo-logo-white.svg",
+          "bytes": 5213,
+          "sha256": "3f5fab385e6ba8d78a586fa44f770651bb401add34302ed5e1452498c7c70bd7"
+        },
+        {
+          "path": "source-brand-kits/unpacked/vitruveo/vitruveo-logo.png",
+          "bytes": 73820,
+          "sha256": "90e896cc9d5ef1fe28d4ec28943070798477a75b069043952151e198da8c58e1"
+        },
+        {
+          "path": "source-brand-kits/unpacked/vitruveo/vitruveo-logo.svg",
+          "bytes": 5535,
+          "sha256": "faaa78e856fdbd983da09d1e48cfdd8cd6ad5b37a6bb3c519a5b38f21df0fc15"
+        },
+        {
+          "path": "source-brand-kits/unpacked/vitruveo/vitruveo-logomark-circle.png",
+          "bytes": 109275,
+          "sha256": "0ea136470ae6974dc1d798d5040d9b35d0282d8c979626f7ab404d3de5663c23"
+        },
+        {
+          "path": "source-brand-kits/unpacked/vitruveo/vitruveo-logomark-circle.svg",
+          "bytes": 3226,
+          "sha256": "2882054ff1de26dc8210b1309a900e0f8c0e1c5658c3c50db7a29ebce33019ba"
+        },
+        {
+          "path": "source-brand-kits/unpacked/vitruveo/vitruveo-logomark-square.png",
+          "bytes": 107023,
+          "sha256": "536e149d4dac22b6770d2fa4bc2db419fb8bf190b2d86329f94cb9c865621bf7"
+        },
+        {
+          "path": "source-brand-kits/unpacked/vitruveo/vitruveo-logomark-square.svg",
+          "bytes": 3225,
+          "sha256": "3973b77e9b38c6a2789d836668541d0f9a4d0c9d207c274bb7c540070fcd3795"
+        },
+        {
+          "path": "source-brand-kits/unpacked/vitruveo/vitruveo-logomark.png",
+          "bytes": 107684,
+          "sha256": "fbdb494d70e55b022fe549d4420e573243a6826b37d5bb8da7384700a98b1ae6"
+        },
+        {
+          "path": "source-brand-kits/unpacked/vitruveo/vitruveo-logomark.svg",
+          "bytes": 3224,
+          "sha256": "6692c2780d72c5bc7a7614d3f205170ffea67f053add8046d217944b351cf8e1"
+        }
+      ],
+      "archiveMembers": [
+        {
+          "archive": "source-brand-kits/vitruveo-brandkit.zip",
+          "member": "vitruveo-logo-bw.svg",
+          "bytes": 5535,
+          "sha256": "b0c510c777b513e794b0f1b541522f00603e34f90e155757a1b46ae796d4c3aa",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/vitruveo/vitruveo-logo-bw.svg"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/vitruveo-brandkit.zip",
+          "member": "vitruveo-logo-dark.svg",
+          "bytes": 5535,
+          "sha256": "cba4a78fc9c1e6801a7f644f9c0fb080837f98744b164ddc292493052dee0983",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/vitruveo/vitruveo-logo-dark.svg"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/vitruveo-brandkit.zip",
+          "member": "vitruveo-logo-white.svg",
+          "bytes": 5213,
+          "sha256": "3f5fab385e6ba8d78a586fa44f770651bb401add34302ed5e1452498c7c70bd7",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/vitruveo/vitruveo-logo-white.svg"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/vitruveo-brandkit.zip",
+          "member": "vitruveo-logo.svg",
+          "bytes": 5535,
+          "sha256": "faaa78e856fdbd983da09d1e48cfdd8cd6ad5b37a6bb3c519a5b38f21df0fc15",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/vitruveo/vitruveo-logo.svg"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/vitruveo-brandkit.zip",
+          "member": "vitruveo-logomark-circle.svg",
+          "bytes": 3226,
+          "sha256": "2882054ff1de26dc8210b1309a900e0f8c0e1c5658c3c50db7a29ebce33019ba",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/vitruveo/vitruveo-logomark-circle.svg"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/vitruveo-brandkit.zip",
+          "member": "vitruveo-logomark-square.svg",
+          "bytes": 3225,
+          "sha256": "3973b77e9b38c6a2789d836668541d0f9a4d0c9d207c274bb7c540070fcd3795",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/vitruveo/vitruveo-logomark-square.svg"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/vitruveo-brandkit.zip",
+          "member": "vitruveo-logomark.svg",
+          "bytes": 3224,
+          "sha256": "6692c2780d72c5bc7a7614d3f205170ffea67f053add8046d217944b351cf8e1",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/vitruveo/vitruveo-logomark.svg"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/vitruveo-brandkit.zip",
+          "member": "vitruveo-logo-bw.png",
+          "bytes": 67833,
+          "sha256": "328cb7de7007cce588eb7a71f01318b166d344097375260971ab244004f0db8b",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/vitruveo/vitruveo-logo-bw.png"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/vitruveo-brandkit.zip",
+          "member": "vitruveo-logo-dark.png",
+          "bytes": 80301,
+          "sha256": "f24e98c9845bd44393a7bc5db1ca0f6240f62c0d5b24166431a985eb40fcb9a0",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/vitruveo/vitruveo-logo-dark.png"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/vitruveo-brandkit.zip",
+          "member": "vitruveo-logo-white.png",
+          "bytes": 51293,
+          "sha256": "013e11ac82f4ee0414a71ba4a4830a5b47c96dfdda96737f2889af9c606cd20e",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/vitruveo/vitruveo-logo-white.png"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/vitruveo-brandkit.zip",
+          "member": "vitruveo-logo.png",
+          "bytes": 73820,
+          "sha256": "90e896cc9d5ef1fe28d4ec28943070798477a75b069043952151e198da8c58e1",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/vitruveo/vitruveo-logo.png"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/vitruveo-brandkit.zip",
+          "member": "vitruveo-logomark-circle.png",
+          "bytes": 109275,
+          "sha256": "0ea136470ae6974dc1d798d5040d9b35d0282d8c979626f7ab404d3de5663c23",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/vitruveo/vitruveo-logomark-circle.png"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/vitruveo-brandkit.zip",
+          "member": "vitruveo-logomark-square.png",
+          "bytes": 107023,
+          "sha256": "536e149d4dac22b6770d2fa4bc2db419fb8bf190b2d86329f94cb9c865621bf7",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/vitruveo/vitruveo-logomark-square.png"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/vitruveo-brandkit.zip",
+          "member": "vitruveo-logomark.png",
+          "bytes": 107684,
+          "sha256": "fbdb494d70e55b022fe549d4420e573243a6826b37d5bb8da7384700a98b1ae6",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/vitruveo/vitruveo-logomark.png"
+          ]
+        }
+      ],
+      "paletteEvidence": "BRAND-COLORS.md",
+      "typography": "Original lettering is artwork; no standalone font or typography specification supplied in this kit."
+    },
+    {
+      "id": "verticalfoundation",
+      "name": "Vertical Foundation",
+      "colors": [
+        "#C2D3C7",
+        "#949F9C",
+        "#7C8280",
+        "#D5E2D8"
+      ],
+      "zip": {
+        "path": "source-brand-kits/verticalfoundation-brandkit.zip",
+        "bytes": 290615,
+        "sha256": "72f0486eafcfe54f183694e5dc131bbb86854303e6793a928881bf586608608a"
+      },
+      "files": [
+        {
+          "path": "source-brand-kits/unpacked/verticalfoundation/verticalfoundation-logo-bw.png",
+          "bytes": 114565,
+          "sha256": "259afafe53db1055a0b37d4b0beee20e29791ede73ebf13c8fc80f46b0a90b02"
+        },
+        {
+          "path": "source-brand-kits/unpacked/verticalfoundation/verticalfoundation-logo-bw.svg",
+          "bytes": 11725,
+          "sha256": "64fe33a8b0cbb72e45cbadb9c52dbf494519feac5c80518555b0ba0f494d53f2"
+        },
+        {
+          "path": "source-brand-kits/unpacked/verticalfoundation/verticalfoundation-logo-dark.png",
+          "bytes": 108865,
+          "sha256": "79011e2659b8e98e32a7ae7b998cbec3784eadd243fe7bec36f08b77728077f9"
+        },
+        {
+          "path": "source-brand-kits/unpacked/verticalfoundation/verticalfoundation-logo-dark.svg",
+          "bytes": 12746,
+          "sha256": "e562476d0c4302b28c12f27831ef28187984f263e8b6f978be2407efcb6abe3a"
+        },
+        {
+          "path": "source-brand-kits/unpacked/verticalfoundation/verticalfoundation-logo-white.png",
+          "bytes": 104497,
+          "sha256": "f28271585bf6e0fae8399345aece2a859b7c7ca886d424bbb377bb48e391500e"
+        },
+        {
+          "path": "source-brand-kits/unpacked/verticalfoundation/verticalfoundation-logo-white.svg",
+          "bytes": 11725,
+          "sha256": "9635f5a017ef03504406c02f7c2ff2176fbbf57e65293b5a97a44dd3c0c1d239"
+        },
+        {
+          "path": "source-brand-kits/unpacked/verticalfoundation/verticalfoundation-logo.png",
+          "bytes": 108865,
+          "sha256": "79011e2659b8e98e32a7ae7b998cbec3784eadd243fe7bec36f08b77728077f9"
+        },
+        {
+          "path": "source-brand-kits/unpacked/verticalfoundation/verticalfoundation-logo.svg",
+          "bytes": 12746,
+          "sha256": "e562476d0c4302b28c12f27831ef28187984f263e8b6f978be2407efcb6abe3a"
+        },
+        {
+          "path": "source-brand-kits/unpacked/verticalfoundation/verticalfoundation-logomark-circle.png",
+          "bytes": 22377,
+          "sha256": "4d4a40e28a6caf2e80aefbc5ceba16ba83c41a8038cf48c9003daa215c1f80ed"
+        },
+        {
+          "path": "source-brand-kits/unpacked/verticalfoundation/verticalfoundation-logomark-circle.svg",
+          "bytes": 3087,
+          "sha256": "4bb9cb06715281a3de50dbc99cb3a25b4d5f9632822e753f1ac22a314e2734b6"
+        },
+        {
+          "path": "source-brand-kits/unpacked/verticalfoundation/verticalfoundation-logomark-square.png",
+          "bytes": 22131,
+          "sha256": "ee61d13d657e9d80e018209eac67ed3d92d1c53b0539a56c84a448d542dd6ad8"
+        },
+        {
+          "path": "source-brand-kits/unpacked/verticalfoundation/verticalfoundation-logomark-square.svg",
+          "bytes": 3086,
+          "sha256": "935176044f478144d205f54c6646b9876a6227f819af7ca8232ddbda1f650833"
+        },
+        {
+          "path": "source-brand-kits/unpacked/verticalfoundation/verticalfoundation-logomark.png",
+          "bytes": 19307,
+          "sha256": "9e2e0632d88908daeea1914e2017b28ffffa774d4f50070d09013288562821f0"
+        },
+        {
+          "path": "source-brand-kits/unpacked/verticalfoundation/verticalfoundation-logomark.svg",
+          "bytes": 3082,
+          "sha256": "4251116ad8eea40c9195ca412f413134d11e1437bccaa4a9629cd1653675b5d7"
+        }
+      ],
+      "archiveMembers": [
+        {
+          "archive": "source-brand-kits/verticalfoundation-brandkit.zip",
+          "member": "verticalfoundation-logo-bw.svg",
+          "bytes": 11725,
+          "sha256": "64fe33a8b0cbb72e45cbadb9c52dbf494519feac5c80518555b0ba0f494d53f2",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/verticalfoundation/verticalfoundation-logo-bw.svg"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/verticalfoundation-brandkit.zip",
+          "member": "verticalfoundation-logo-dark.svg",
+          "bytes": 12746,
+          "sha256": "e562476d0c4302b28c12f27831ef28187984f263e8b6f978be2407efcb6abe3a",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/verticalfoundation/verticalfoundation-logo-dark.svg",
+            "source-brand-kits/unpacked/verticalfoundation/verticalfoundation-logo.svg"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/verticalfoundation-brandkit.zip",
+          "member": "verticalfoundation-logo-white.svg",
+          "bytes": 11725,
+          "sha256": "9635f5a017ef03504406c02f7c2ff2176fbbf57e65293b5a97a44dd3c0c1d239",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/verticalfoundation/verticalfoundation-logo-white.svg"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/verticalfoundation-brandkit.zip",
+          "member": "verticalfoundation-logo.svg",
+          "bytes": 12746,
+          "sha256": "e562476d0c4302b28c12f27831ef28187984f263e8b6f978be2407efcb6abe3a",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/verticalfoundation/verticalfoundation-logo-dark.svg",
+            "source-brand-kits/unpacked/verticalfoundation/verticalfoundation-logo.svg"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/verticalfoundation-brandkit.zip",
+          "member": "verticalfoundation-logomark-circle.svg",
+          "bytes": 3087,
+          "sha256": "4bb9cb06715281a3de50dbc99cb3a25b4d5f9632822e753f1ac22a314e2734b6",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/verticalfoundation/verticalfoundation-logomark-circle.svg"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/verticalfoundation-brandkit.zip",
+          "member": "verticalfoundation-logomark-square.svg",
+          "bytes": 3086,
+          "sha256": "935176044f478144d205f54c6646b9876a6227f819af7ca8232ddbda1f650833",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/verticalfoundation/verticalfoundation-logomark-square.svg"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/verticalfoundation-brandkit.zip",
+          "member": "verticalfoundation-logomark.svg",
+          "bytes": 3082,
+          "sha256": "4251116ad8eea40c9195ca412f413134d11e1437bccaa4a9629cd1653675b5d7",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/verticalfoundation/verticalfoundation-logomark.svg"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/verticalfoundation-brandkit.zip",
+          "member": "verticalfoundation-logo-bw.png",
+          "bytes": 114565,
+          "sha256": "259afafe53db1055a0b37d4b0beee20e29791ede73ebf13c8fc80f46b0a90b02",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/verticalfoundation/verticalfoundation-logo-bw.png"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/verticalfoundation-brandkit.zip",
+          "member": "verticalfoundation-logo-dark.png",
+          "bytes": 108865,
+          "sha256": "79011e2659b8e98e32a7ae7b998cbec3784eadd243fe7bec36f08b77728077f9",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/verticalfoundation/verticalfoundation-logo-dark.png",
+            "source-brand-kits/unpacked/verticalfoundation/verticalfoundation-logo.png"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/verticalfoundation-brandkit.zip",
+          "member": "verticalfoundation-logo-white.png",
+          "bytes": 104497,
+          "sha256": "f28271585bf6e0fae8399345aece2a859b7c7ca886d424bbb377bb48e391500e",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/verticalfoundation/verticalfoundation-logo-white.png"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/verticalfoundation-brandkit.zip",
+          "member": "verticalfoundation-logo.png",
+          "bytes": 108865,
+          "sha256": "79011e2659b8e98e32a7ae7b998cbec3784eadd243fe7bec36f08b77728077f9",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/verticalfoundation/verticalfoundation-logo-dark.png",
+            "source-brand-kits/unpacked/verticalfoundation/verticalfoundation-logo.png"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/verticalfoundation-brandkit.zip",
+          "member": "verticalfoundation-logomark-circle.png",
+          "bytes": 22377,
+          "sha256": "4d4a40e28a6caf2e80aefbc5ceba16ba83c41a8038cf48c9003daa215c1f80ed",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/verticalfoundation/verticalfoundation-logomark-circle.png"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/verticalfoundation-brandkit.zip",
+          "member": "verticalfoundation-logomark-square.png",
+          "bytes": 22131,
+          "sha256": "ee61d13d657e9d80e018209eac67ed3d92d1c53b0539a56c84a448d542dd6ad8",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/verticalfoundation/verticalfoundation-logomark-square.png"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/verticalfoundation-brandkit.zip",
+          "member": "verticalfoundation-logomark.png",
+          "bytes": 19307,
+          "sha256": "9e2e0632d88908daeea1914e2017b28ffffa774d4f50070d09013288562821f0",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/verticalfoundation/verticalfoundation-logomark.png"
+          ]
+        }
+      ],
+      "paletteEvidence": "BRAND-COLORS.md",
+      "typography": "Original lettering is artwork; no standalone font or typography specification supplied in this kit."
+    },
+    {
+      "id": "pretrend",
+      "name": "PreTrend",
+      "colors": [
+        "#7ABE4D",
+        "#A5D03F",
+        "#509B7C",
+        "#0057D6"
+      ],
+      "zip": {
+        "path": "source-brand-kits/pretrend-brandkit.zip",
+        "bytes": 723804,
+        "sha256": "9ff787d5a026cbc00b5408350d3a36ce8e92523d1b59f84e74a0d5429d498cbf"
+      },
+      "files": [
+        {
+          "path": "source-brand-kits/unpacked/pretrend/pretrend-logo-bw.png",
+          "bytes": 126416,
+          "sha256": "d8d88fb86aa8148b03d898236851b2852bded5a66a5e01c6c003e7a55c1b8067"
+        },
+        {
+          "path": "source-brand-kits/unpacked/pretrend/pretrend-logo-bw.svg",
+          "bytes": 34232,
+          "sha256": "238bfb53e7f5df01e5944a72c8794e90f2d5404c4f838c71a28a000148df3744"
+        },
+        {
+          "path": "source-brand-kits/unpacked/pretrend/pretrend-logo-dark.png",
+          "bytes": 204899,
+          "sha256": "d7385e8129515a12326d53e6dcc2e1c25644dfb4d3a2532760dae802f7b8563e"
+        },
+        {
+          "path": "source-brand-kits/unpacked/pretrend/pretrend-logo-dark.svg",
+          "bytes": 45765,
+          "sha256": "0c826e82c31dceff81805bbab244675fa4b70790cc7367a207242a26ba62c2e6"
+        },
+        {
+          "path": "source-brand-kits/unpacked/pretrend/pretrend-logo-white.png",
+          "bytes": 53181,
+          "sha256": "907098c3452ca15c49dbb14fb0c079b2261bb3bd4685678b882c855aa4e94f2a"
+        },
+        {
+          "path": "source-brand-kits/unpacked/pretrend/pretrend-logo-white.svg",
+          "bytes": 45720,
+          "sha256": "ac0c13ae9f39afe37f8fde538dbeb36d76494eb051c145e188eba0031b95851e"
+        },
+        {
+          "path": "source-brand-kits/unpacked/pretrend/pretrend-logo.png",
+          "bytes": 199209,
+          "sha256": "faef71ffa049e48b1ac2a5dade16d13eeef141cb5997567ca8839b3d0561f6a0"
+        },
+        {
+          "path": "source-brand-kits/unpacked/pretrend/pretrend-logo.svg",
+          "bytes": 45829,
+          "sha256": "a3c120b917221637ac87efb7c56ca2ef7e6881de9dcb3599fd8a9ed32b774e8c"
+        },
+        {
+          "path": "source-brand-kits/unpacked/pretrend/pretrend-logomark-circle.png",
+          "bytes": 132595,
+          "sha256": "c75d8993bb1f4eb8cc8227a516893b951a9ae4be2f6ce7cefcb61b3a29eb77e8"
+        },
+        {
+          "path": "source-brand-kits/unpacked/pretrend/pretrend-logomark-circle.svg",
+          "bytes": 35581,
+          "sha256": "02aca5df94f26f84fdb1e8921e8c2a48ab306b93ea539eb8b8c909dd9306c8c0"
+        },
+        {
+          "path": "source-brand-kits/unpacked/pretrend/pretrend-logomark-square.png",
+          "bytes": 184872,
+          "sha256": "be0db0a2e2210a8077befa14d46c9140ec0eca199e9329b3ff2f8f4f04741b7f"
+        },
+        {
+          "path": "source-brand-kits/unpacked/pretrend/pretrend-logomark-square.svg",
+          "bytes": 35573,
+          "sha256": "72efb480d4756e72b01366c61b2501813015c459b756c1b78051fea76c546f64"
+        },
+        {
+          "path": "source-brand-kits/unpacked/pretrend/pretrend-logomark.png",
+          "bytes": 190173,
+          "sha256": "e163473c33db9a917989aa07b747362b57de1928f4426cb35bf49f2b09fc1c7e"
+        },
+        {
+          "path": "source-brand-kits/unpacked/pretrend/pretrend-logomark.svg",
+          "bytes": 35573,
+          "sha256": "d5fbfd7091630df7b4d09c190a8fa4ebc0fb28a10ab313ccec823c1beb881b15"
+        }
+      ],
+      "archiveMembers": [
+        {
+          "archive": "source-brand-kits/pretrend-brandkit.zip",
+          "member": "pretrend-logo-bw.svg",
+          "bytes": 34232,
+          "sha256": "238bfb53e7f5df01e5944a72c8794e90f2d5404c4f838c71a28a000148df3744",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/pretrend/pretrend-logo-bw.svg"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/pretrend-brandkit.zip",
+          "member": "pretrend-logo-dark.svg",
+          "bytes": 45765,
+          "sha256": "0c826e82c31dceff81805bbab244675fa4b70790cc7367a207242a26ba62c2e6",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/pretrend/pretrend-logo-dark.svg"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/pretrend-brandkit.zip",
+          "member": "pretrend-logo-white.svg",
+          "bytes": 45720,
+          "sha256": "ac0c13ae9f39afe37f8fde538dbeb36d76494eb051c145e188eba0031b95851e",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/pretrend/pretrend-logo-white.svg"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/pretrend-brandkit.zip",
+          "member": "pretrend-logo.svg",
+          "bytes": 45829,
+          "sha256": "a3c120b917221637ac87efb7c56ca2ef7e6881de9dcb3599fd8a9ed32b774e8c",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/pretrend/pretrend-logo.svg"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/pretrend-brandkit.zip",
+          "member": "pretrend-logomark-circle.svg",
+          "bytes": 35581,
+          "sha256": "02aca5df94f26f84fdb1e8921e8c2a48ab306b93ea539eb8b8c909dd9306c8c0",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/pretrend/pretrend-logomark-circle.svg"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/pretrend-brandkit.zip",
+          "member": "pretrend-logomark-square.svg",
+          "bytes": 35573,
+          "sha256": "72efb480d4756e72b01366c61b2501813015c459b756c1b78051fea76c546f64",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/pretrend/pretrend-logomark-square.svg"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/pretrend-brandkit.zip",
+          "member": "pretrend-logomark.svg",
+          "bytes": 35573,
+          "sha256": "d5fbfd7091630df7b4d09c190a8fa4ebc0fb28a10ab313ccec823c1beb881b15",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/pretrend/pretrend-logomark.svg"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/pretrend-brandkit.zip",
+          "member": "pretrend-logo-bw.png",
+          "bytes": 126416,
+          "sha256": "d8d88fb86aa8148b03d898236851b2852bded5a66a5e01c6c003e7a55c1b8067",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/pretrend/pretrend-logo-bw.png"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/pretrend-brandkit.zip",
+          "member": "pretrend-logo-dark.png",
+          "bytes": 204899,
+          "sha256": "d7385e8129515a12326d53e6dcc2e1c25644dfb4d3a2532760dae802f7b8563e",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/pretrend/pretrend-logo-dark.png"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/pretrend-brandkit.zip",
+          "member": "pretrend-logo-white.png",
+          "bytes": 53181,
+          "sha256": "907098c3452ca15c49dbb14fb0c079b2261bb3bd4685678b882c855aa4e94f2a",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/pretrend/pretrend-logo-white.png"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/pretrend-brandkit.zip",
+          "member": "pretrend-logo.png",
+          "bytes": 199209,
+          "sha256": "faef71ffa049e48b1ac2a5dade16d13eeef141cb5997567ca8839b3d0561f6a0",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/pretrend/pretrend-logo.png"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/pretrend-brandkit.zip",
+          "member": "pretrend-logomark-circle.png",
+          "bytes": 132595,
+          "sha256": "c75d8993bb1f4eb8cc8227a516893b951a9ae4be2f6ce7cefcb61b3a29eb77e8",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/pretrend/pretrend-logomark-circle.png"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/pretrend-brandkit.zip",
+          "member": "pretrend-logomark-square.png",
+          "bytes": 184872,
+          "sha256": "be0db0a2e2210a8077befa14d46c9140ec0eca199e9329b3ff2f8f4f04741b7f",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/pretrend/pretrend-logomark-square.png"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/pretrend-brandkit.zip",
+          "member": "pretrend-logomark.png",
+          "bytes": 190173,
+          "sha256": "e163473c33db9a917989aa07b747362b57de1928f4426cb35bf49f2b09fc1c7e",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/pretrend/pretrend-logomark.png"
+          ]
+        }
+      ],
+      "paletteEvidence": "BRAND-COLORS.md",
+      "typography": "Original lettering is artwork; no standalone font or typography specification supplied in this kit."
+    },
+    {
+      "id": "aiwars",
+      "name": "AI Wars",
+      "colors": [
+        "#0B5CFF",
+        "#060B14"
+      ],
+      "zip": {
+        "path": "source-brand-kits/aiwars-brandkit.zip",
+        "bytes": 335802,
+        "sha256": "948f7b7234be79eecb83bd0fe3891aaee1cfc99f1c9b329f48b75d5f69d0a8a4"
+      },
+      "files": [
+        {
+          "path": "source-brand-kits/unpacked/aiwars/aiwars-logo-bw.png",
+          "bytes": 79184,
+          "sha256": "6738609e143ba642096f2e9000f27cbbe5c3deec2725fb7b5ed659159505ade4"
+        },
+        {
+          "path": "source-brand-kits/unpacked/aiwars/aiwars-logo-bw.svg",
+          "bytes": 3494,
+          "sha256": "034ae4f758b3913b2896626dbd4503c3c4751a31f6e0b80302a9dc34a8645e5d"
+        },
+        {
+          "path": "source-brand-kits/unpacked/aiwars/aiwars-logo-dark.png",
+          "bytes": 65917,
+          "sha256": "5c6911c007cdf12f6b00e49aea968b7a7e38da2075f2b888a26d1bcc4c5b5c25"
+        },
+        {
+          "path": "source-brand-kits/unpacked/aiwars/aiwars-logo-dark.svg",
+          "bytes": 3494,
+          "sha256": "edef73e8e77b75152c20968a0dc80a01681cf369969e096f7a51b5d0188a5a1b"
+        },
+        {
+          "path": "source-brand-kits/unpacked/aiwars/aiwars-logo-white.png",
+          "bytes": 72003,
+          "sha256": "dc4e6926c5b61aaafcad5e4dfc41f50f025b6a632fdd191853565024ea526390"
+        },
+        {
+          "path": "source-brand-kits/unpacked/aiwars/aiwars-logo-white.svg",
+          "bytes": 3494,
+          "sha256": "40470dab89dcb4635b3fd213e7034ae7a3d625af6c684417f60d1f6754367f3c"
+        },
+        {
+          "path": "source-brand-kits/unpacked/aiwars/aiwars-logo.png",
+          "bytes": 66276,
+          "sha256": "a71e5e8328dac6c994cd8bf1e11c0260595170de812cc5b50a6a414a96d1f779"
+        },
+        {
+          "path": "source-brand-kits/unpacked/aiwars/aiwars-logo.svg",
+          "bytes": 3494,
+          "sha256": "bb3bb5ac0c83b948f3149d0ce43be8df544556132223f52f9783ec58c4b46de3"
+        },
+        {
+          "path": "source-brand-kits/unpacked/aiwars/aiwars-logomark-circle.png",
+          "bytes": 29846,
+          "sha256": "5a6cf90663b7dbbf493d7bf3dfba1d6eb67ec2bc066bd598c197c051d5ed4cea"
+        },
+        {
+          "path": "source-brand-kits/unpacked/aiwars/aiwars-logomark-circle.svg",
+          "bytes": 3498,
+          "sha256": "28db609dbdd373e52d53ad5f0e7029177005be2d804c73ffbd5c7ca9595764bb"
+        },
+        {
+          "path": "source-brand-kits/unpacked/aiwars/aiwars-logomark-square.png",
+          "bytes": 29785,
+          "sha256": "9479a7672811e75e73878d0c792208354cfa1c20208d4062105cfe7064d257fe"
+        },
+        {
+          "path": "source-brand-kits/unpacked/aiwars/aiwars-logomark-square.svg",
+          "bytes": 3500,
+          "sha256": "daa9ccc88f45f1715be6aa53d3c3404bc37565e7ebe61c025be298047cb58c15"
+        },
+        {
+          "path": "source-brand-kits/unpacked/aiwars/aiwars-logomark.png",
+          "bytes": 24468,
+          "sha256": "a604853eaca0177302a5611c6b45f20e024ad9ccf59105a2e29ae9d5ea89b824"
+        },
+        {
+          "path": "source-brand-kits/unpacked/aiwars/aiwars-logomark.svg",
+          "bytes": 3494,
+          "sha256": "bb3bb5ac0c83b948f3149d0ce43be8df544556132223f52f9783ec58c4b46de3"
+        }
+      ],
+      "archiveMembers": [
+        {
+          "archive": "source-brand-kits/aiwars-brandkit.zip",
+          "member": "aiwars-logo-bw.svg",
+          "bytes": 3494,
+          "sha256": "034ae4f758b3913b2896626dbd4503c3c4751a31f6e0b80302a9dc34a8645e5d",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/aiwars/aiwars-logo-bw.svg"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/aiwars-brandkit.zip",
+          "member": "aiwars-logo-dark.svg",
+          "bytes": 3494,
+          "sha256": "edef73e8e77b75152c20968a0dc80a01681cf369969e096f7a51b5d0188a5a1b",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/aiwars/aiwars-logo-dark.svg"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/aiwars-brandkit.zip",
+          "member": "aiwars-logo-white.svg",
+          "bytes": 3494,
+          "sha256": "40470dab89dcb4635b3fd213e7034ae7a3d625af6c684417f60d1f6754367f3c",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/aiwars/aiwars-logo-white.svg"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/aiwars-brandkit.zip",
+          "member": "aiwars-logo.svg",
+          "bytes": 3494,
+          "sha256": "bb3bb5ac0c83b948f3149d0ce43be8df544556132223f52f9783ec58c4b46de3",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/aiwars/aiwars-logo.svg",
+            "source-brand-kits/unpacked/aiwars/aiwars-logomark.svg"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/aiwars-brandkit.zip",
+          "member": "aiwars-logomark-circle.svg",
+          "bytes": 3498,
+          "sha256": "28db609dbdd373e52d53ad5f0e7029177005be2d804c73ffbd5c7ca9595764bb",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/aiwars/aiwars-logomark-circle.svg"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/aiwars-brandkit.zip",
+          "member": "aiwars-logomark-square.svg",
+          "bytes": 3500,
+          "sha256": "daa9ccc88f45f1715be6aa53d3c3404bc37565e7ebe61c025be298047cb58c15",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/aiwars/aiwars-logomark-square.svg"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/aiwars-brandkit.zip",
+          "member": "aiwars-logomark.svg",
+          "bytes": 3494,
+          "sha256": "bb3bb5ac0c83b948f3149d0ce43be8df544556132223f52f9783ec58c4b46de3",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/aiwars/aiwars-logo.svg",
+            "source-brand-kits/unpacked/aiwars/aiwars-logomark.svg"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/aiwars-brandkit.zip",
+          "member": "aiwars-logo-bw.png",
+          "bytes": 79184,
+          "sha256": "6738609e143ba642096f2e9000f27cbbe5c3deec2725fb7b5ed659159505ade4",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/aiwars/aiwars-logo-bw.png"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/aiwars-brandkit.zip",
+          "member": "aiwars-logo-dark.png",
+          "bytes": 65917,
+          "sha256": "5c6911c007cdf12f6b00e49aea968b7a7e38da2075f2b888a26d1bcc4c5b5c25",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/aiwars/aiwars-logo-dark.png"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/aiwars-brandkit.zip",
+          "member": "aiwars-logo-white.png",
+          "bytes": 72003,
+          "sha256": "dc4e6926c5b61aaafcad5e4dfc41f50f025b6a632fdd191853565024ea526390",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/aiwars/aiwars-logo-white.png"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/aiwars-brandkit.zip",
+          "member": "aiwars-logo.png",
+          "bytes": 66276,
+          "sha256": "a71e5e8328dac6c994cd8bf1e11c0260595170de812cc5b50a6a414a96d1f779",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/aiwars/aiwars-logo.png"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/aiwars-brandkit.zip",
+          "member": "aiwars-logomark-circle.png",
+          "bytes": 29846,
+          "sha256": "5a6cf90663b7dbbf493d7bf3dfba1d6eb67ec2bc066bd598c197c051d5ed4cea",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/aiwars/aiwars-logomark-circle.png"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/aiwars-brandkit.zip",
+          "member": "aiwars-logomark-square.png",
+          "bytes": 29785,
+          "sha256": "9479a7672811e75e73878d0c792208354cfa1c20208d4062105cfe7064d257fe",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/aiwars/aiwars-logomark-square.png"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/aiwars-brandkit.zip",
+          "member": "aiwars-logomark.png",
+          "bytes": 24468,
+          "sha256": "a604853eaca0177302a5611c6b45f20e024ad9ccf59105a2e29ae9d5ea89b824",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/aiwars/aiwars-logomark.png"
+          ]
+        }
+      ],
+      "paletteEvidence": "BRAND-COLORS.md",
+      "typography": "Original lettering is artwork; no standalone font or typography specification supplied in this kit."
+    },
+    {
+      "id": "vtruscope",
+      "name": "VTRU Scope",
+      "colors": [
+        "#FF00FF",
+        "#00FFFF",
+        "#FFFFFF"
+      ],
+      "zip": {
+        "path": "source-brand-kits/vtruscope-brandkit.zip",
+        "bytes": 569278,
+        "sha256": "96f045764ab433a728b7a0dbb516fca4c3e657f982e7a479f85cf1e0b58f0b88"
+      },
+      "files": [
+        {
+          "path": "source-brand-kits/unpacked/vtruscope/vtruscope-logo-bw.png",
+          "bytes": 74594,
+          "sha256": "0a7e2bd38e90665b49ecb9666e315b98647978957b772932b84b37865bf35400"
+        },
+        {
+          "path": "source-brand-kits/unpacked/vtruscope/vtruscope-logo-bw.svg",
+          "bytes": 6148,
+          "sha256": "f67da89ae28465602b900bc7357685ea65e00ef36d13f7aefa6e058aa743a02a"
+        },
+        {
+          "path": "source-brand-kits/unpacked/vtruscope/vtruscope-logo-dark.png",
+          "bytes": 91742,
+          "sha256": "8080f10927830015be3c5d3bd2235c3b1d62d007e73ac3b7ccee871e2be00973"
+        },
+        {
+          "path": "source-brand-kits/unpacked/vtruscope/vtruscope-logo-dark.svg",
+          "bytes": 6109,
+          "sha256": "10beda69b8476c723ac5ff8d1c316f843b9367b7fd48b0e6fd338323caf68211"
+        },
+        {
+          "path": "source-brand-kits/unpacked/vtruscope/vtruscope-logo-white.png",
+          "bytes": 58723,
+          "sha256": "e945196de93e221b5594bd2801c3148204571e9c27bd0087ead2b92d46e348f8"
+        },
+        {
+          "path": "source-brand-kits/unpacked/vtruscope/vtruscope-logo-white.svg",
+          "bytes": 6011,
+          "sha256": "1ba560290c5dc3a78296b381b4fbf18743ab9be1e27019ac1cd5ef3814d5d591"
+        },
+        {
+          "path": "source-brand-kits/unpacked/vtruscope/vtruscope-logo.png",
+          "bytes": 84915,
+          "sha256": "700b7e236fe80d4e03fee5cd7597293a02a58091bbe2eaaddbdb0b8f1396c67e"
+        },
+        {
+          "path": "source-brand-kits/unpacked/vtruscope/vtruscope-logo.svg",
+          "bytes": 6109,
+          "sha256": "56736e8cd58c98c65eb3a82eda968d3e75b473b42dc34e600531f8ca717d1025"
+        },
+        {
+          "path": "source-brand-kits/unpacked/vtruscope/vtruscope-logomark-circle.png",
+          "bytes": 134851,
+          "sha256": "85176ed60d862abc135bd4bc121df372cc7030018f4f9009322e99da6934f9d9"
+        },
+        {
+          "path": "source-brand-kits/unpacked/vtruscope/vtruscope-logomark-circle.svg",
+          "bytes": 4001,
+          "sha256": "ae5c65f31d3bf2fe6eb27b9fe7118f041c98ba1b9d8a63ba3c2a19215c76d7ee"
+        },
+        {
+          "path": "source-brand-kits/unpacked/vtruscope/vtruscope-logomark-square.png",
+          "bytes": 122938,
+          "sha256": "6c4540d2b18aa5c37e12e438a9eb26ca7c408b3ac412de9741c14c147e0db591"
+        },
+        {
+          "path": "source-brand-kits/unpacked/vtruscope/vtruscope-logomark-square.svg",
+          "bytes": 4002,
+          "sha256": "b179f5ac44685d518cb02f9a7ba5ed495d67b7b8f3d94cf434619f0445de2012"
+        },
+        {
+          "path": "source-brand-kits/unpacked/vtruscope/vtruscope-logomark.png",
+          "bytes": 128858,
+          "sha256": "66eb9d6643392f25e77a4af7c22f8014475d65eeec2ee1f59df1c3fb26e21d4b"
+        },
+        {
+          "path": "source-brand-kits/unpacked/vtruscope/vtruscope-logomark.svg",
+          "bytes": 3999,
+          "sha256": "ca259026c016ab89ccaaa5e16200a75c4b7a1b04d919fd262254fb8e77735ecf"
+        }
+      ],
+      "archiveMembers": [
+        {
+          "archive": "source-brand-kits/vtruscope-brandkit.zip",
+          "member": "vtruscope-logo-bw.svg",
+          "bytes": 6148,
+          "sha256": "f67da89ae28465602b900bc7357685ea65e00ef36d13f7aefa6e058aa743a02a",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/vtruscope/vtruscope-logo-bw.svg"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/vtruscope-brandkit.zip",
+          "member": "vtruscope-logo-dark.svg",
+          "bytes": 6109,
+          "sha256": "10beda69b8476c723ac5ff8d1c316f843b9367b7fd48b0e6fd338323caf68211",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/vtruscope/vtruscope-logo-dark.svg"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/vtruscope-brandkit.zip",
+          "member": "vtruscope-logo-white.svg",
+          "bytes": 6011,
+          "sha256": "1ba560290c5dc3a78296b381b4fbf18743ab9be1e27019ac1cd5ef3814d5d591",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/vtruscope/vtruscope-logo-white.svg"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/vtruscope-brandkit.zip",
+          "member": "vtruscope-logo.svg",
+          "bytes": 6109,
+          "sha256": "56736e8cd58c98c65eb3a82eda968d3e75b473b42dc34e600531f8ca717d1025",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/vtruscope/vtruscope-logo.svg"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/vtruscope-brandkit.zip",
+          "member": "vtruscope-logomark-circle.svg",
+          "bytes": 4001,
+          "sha256": "ae5c65f31d3bf2fe6eb27b9fe7118f041c98ba1b9d8a63ba3c2a19215c76d7ee",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/vtruscope/vtruscope-logomark-circle.svg"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/vtruscope-brandkit.zip",
+          "member": "vtruscope-logomark-square.svg",
+          "bytes": 4002,
+          "sha256": "b179f5ac44685d518cb02f9a7ba5ed495d67b7b8f3d94cf434619f0445de2012",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/vtruscope/vtruscope-logomark-square.svg"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/vtruscope-brandkit.zip",
+          "member": "vtruscope-logomark.svg",
+          "bytes": 3999,
+          "sha256": "ca259026c016ab89ccaaa5e16200a75c4b7a1b04d919fd262254fb8e77735ecf",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/vtruscope/vtruscope-logomark.svg"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/vtruscope-brandkit.zip",
+          "member": "vtruscope-logo-bw.png",
+          "bytes": 74594,
+          "sha256": "0a7e2bd38e90665b49ecb9666e315b98647978957b772932b84b37865bf35400",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/vtruscope/vtruscope-logo-bw.png"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/vtruscope-brandkit.zip",
+          "member": "vtruscope-logo-dark.png",
+          "bytes": 91742,
+          "sha256": "8080f10927830015be3c5d3bd2235c3b1d62d007e73ac3b7ccee871e2be00973",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/vtruscope/vtruscope-logo-dark.png"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/vtruscope-brandkit.zip",
+          "member": "vtruscope-logo-white.png",
+          "bytes": 58723,
+          "sha256": "e945196de93e221b5594bd2801c3148204571e9c27bd0087ead2b92d46e348f8",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/vtruscope/vtruscope-logo-white.png"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/vtruscope-brandkit.zip",
+          "member": "vtruscope-logo.png",
+          "bytes": 84915,
+          "sha256": "700b7e236fe80d4e03fee5cd7597293a02a58091bbe2eaaddbdb0b8f1396c67e",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/vtruscope/vtruscope-logo.png"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/vtruscope-brandkit.zip",
+          "member": "vtruscope-logomark-circle.png",
+          "bytes": 134851,
+          "sha256": "85176ed60d862abc135bd4bc121df372cc7030018f4f9009322e99da6934f9d9",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/vtruscope/vtruscope-logomark-circle.png"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/vtruscope-brandkit.zip",
+          "member": "vtruscope-logomark-square.png",
+          "bytes": 122938,
+          "sha256": "6c4540d2b18aa5c37e12e438a9eb26ca7c408b3ac412de9741c14c147e0db591",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/vtruscope/vtruscope-logomark-square.png"
+          ]
+        },
+        {
+          "archive": "source-brand-kits/vtruscope-brandkit.zip",
+          "member": "vtruscope-logomark.png",
+          "bytes": 128858,
+          "sha256": "66eb9d6643392f25e77a4af7c22f8014475d65eeec2ee1f59df1c3fb26e21d4b",
+          "identicalLoosePaths": [
+            "source-brand-kits/unpacked/vtruscope/vtruscope-logomark.png"
+          ]
+        }
+      ],
+      "paletteEvidence": "BRAND-COLORS.md",
+      "typography": "Original lettering is artwork; no standalone font or typography specification supplied in this kit."
+    }
+  ]
+}
